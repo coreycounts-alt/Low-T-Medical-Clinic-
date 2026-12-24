@@ -1,0 +1,33 @@
+# Dependencies and build output
+node_modules/
+dist/
+build/
+.astro/
+.next/
+coverage/
+*.log
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*
+secrets/
+
+# Keep private reference material outside this repository
+private/
+recovery-archive/
+local-references/
+exports/
+*.sql
+*.dump
+*.bak
+
+# Local tools
+.DS_Store
+.vscode/
+.idea/
