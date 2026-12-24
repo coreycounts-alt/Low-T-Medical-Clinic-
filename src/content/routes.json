@@ -1,0 +1,162 @@
+[
+  {
+    "path": "/",
+    "label": "Home",
+    "group": "main",
+    "title": "Low T Medical Clinic",
+    "description": "Explore the planned hormone health education website.",
+    "heading": "Hormone health. With clarity.",
+    "intro": "Explore the planned patient education and clinician-guided care resources for Low T Medical Clinic.",
+    "sections": [
+      {
+        "heading": "Education and qualified review",
+        "text": "The website is being developed to explain men's and women's hormone health, laboratory testing and the role of qualified clinical review."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "new-preview-copy; historical path candidate"
+  },
+  {
+    "path": "/mens-hormone-therapy",
+    "label": "Men's hormones",
+    "group": "main",
+    "title": "Men's hormone health",
+    "description": "Planned educational resources about men's hormone health.",
+    "heading": "Men's hormone health",
+    "intro": "Learn how hormone health can be discussed with a qualified clinician.",
+    "sections": [
+      {
+        "heading": "Clinical review comes first",
+        "text": "Symptoms alone do not establish a diagnosis. Individual evaluation, appropriate testing and clinical judgment determine whether care is appropriate."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "new-preview-copy; historical path candidate"
+  },
+  {
+    "path": "/womens-hormone-therapy",
+    "label": "Women's hormones",
+    "group": "main",
+    "title": "Women's hormone health",
+    "description": "Planned educational resources about women's hormone health.",
+    "heading": "Women's hormone health",
+    "intro": "An educational starting point for discussing hormone health with a qualified clinician.",
+    "sections": [
+      {
+        "heading": "Individualized evaluation",
+        "text": "Clinical history, symptoms and appropriate testing may inform an individualized discussion. This preview does not assess treatment eligibility."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "new-preview-copy; historical path candidate"
+  },
+  {
+    "path": "/lab-testing",
+    "label": "Lab education",
+    "group": "main",
+    "title": "Laboratory education",
+    "description": "Learn about the role of laboratory testing in clinician-guided care.",
+    "heading": "Laboratory education",
+    "intro": "Laboratory results can be one part of a qualified clinical assessment.",
+    "sections": [
+      {
+        "heading": "Interpretation in context",
+        "text": "A lab value should be considered with the clinical history and other relevant information. No lab results are requested or stored by this preview."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "new-preview-copy; historical path candidate"
+  },
+  {
+    "path": "/about",
+    "label": "About",
+    "group": "main",
+    "title": "About Low T Medical Clinic",
+    "description": "Planned information about Low T Medical Clinic.",
+    "heading": "About Low T Medical Clinic",
+    "intro": "This page will describe the clinic's approved care model and verified operational information.",
+    "sections": [
+      {
+        "heading": "Information pending review",
+        "text": "Provider details, location availability and program descriptions will be added after verification."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "new-preview-copy; historical path candidate"
+  },
+  {
+    "path": "/pricing",
+    "label": "Pricing",
+    "group": "footer",
+    "title": "Program pricing",
+    "description": "Program pricing information pending verification.",
+    "heading": "Program pricing",
+    "intro": "Current program pricing and inclusions have not been approved for this preview.",
+    "sections": [
+      {
+        "heading": "No payment collection",
+        "text": "This development site does not accept payments or reservations."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "new-preview-copy; historical path candidate"
+  },
+  {
+    "path": "/contact",
+    "label": "Contact",
+    "group": "main",
+    "title": "Contact",
+    "description": "Contact information pending verification.",
+    "heading": "Contact",
+    "intro": "Verified contact channels will be added before public launch.",
+    "sections": [
+      {
+        "heading": "No clinical intake",
+        "text": "Do not submit personal or medical information through this development site."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "new-preview-copy; historical path candidate"
+  },
+  {
+    "path": "/privacy-policy",
+    "label": "Privacy",
+    "group": "footer",
+    "title": "Privacy information",
+    "description": "Privacy information for the development scaffold.",
+    "heading": "Privacy information",
+    "intro": "This is not a final privacy policy for the operating practice.",
+    "sections": [
+      {
+        "heading": "Development scope",
+        "text": "The scaffold contains no clinical intake forms, patient account features or payment collection. Hosting providers may process ordinary technical request information. A reviewed privacy notice is required before launch."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "new-preview-copy; historical path candidate"
+  }
+]
