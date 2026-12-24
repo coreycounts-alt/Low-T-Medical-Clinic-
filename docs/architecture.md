@@ -5,7 +5,7 @@ Use Node 22, standard JavaScript modules, native node:test and static HTML outpu
 
 ## Structure
 - src/content/routes.json: public-safe route/content registry with review state, canonical flag and provenance.
-- src/content/release.json: default-deny release record. Approved content must have non-sensitive review references.
+- src/content/release.json: default-deny release record. Approved content must have non-sensitive review references and a matching SHA-256 digest of the reviewed route registry.
 - src/lib/validation.mjs and site.mjs: deterministic route and output contracts, release gate and SEO/headers generation.
 - src/components and src/layouts: reusable page rendering.
 - src/styles: semantic design tokens, responsive layout, typography fallbacks. Obtain verified licensed fonts and media separately.

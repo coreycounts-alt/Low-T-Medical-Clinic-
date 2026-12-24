@@ -1,5 +1,5 @@
 import {execFileSync} from 'node:child_process';
-import {readFileSync} from 'node:fs';
+import {readFileSync,lstatSync} from 'node:fs';
 const files = execFileSync('git',['ls-files','-z'],{encoding:'utf8'}).split('\0').filter(Boolean);
 const forbiddenPath = /(^|\/)(private|recovery-archive|local-references|exports|secrets|credentials[^/]*)(\/|$)|(^|\/)\.env(?:\.|$)|\.(?:pem|key|p12|pfx|sql|dump|bak)$/i;
 const secrets = [
@@ -14,7 +14,8 @@ const secrets = [
 let failed=false;
 for (const f of files) {
   if (forbiddenPath.test(f) && !f.endsWith('.env.example')) {console.error('Prohibited tracked path: '+f);failed=true;continue;}
-  if (!/\.(?:md|json|mjs|js|ts|tsx|html|css|txt|yml|yaml|xml|svg|csv)$/.test(f)) continue;
+  if (lstatSync(f).isSymbolicLink()) {console.error('Tracked symlink requires review: '+f);failed=true;continue;}
+  if (!/\.(?:md|json|mjs|js|ts|tsx|html|css|txt|yml|yaml|xml|svg|csv|example)$/.test(f) && !/(^|\/)\.(?:npmrc|gitignore|nvmrc)$/.test(f)) continue;
   const content=readFileSync(f,'utf8');
   if (secrets.some(re=>re.test(content))) {console.error('Potential restricted material in '+f+' (value omitted)');failed=true;}
 }

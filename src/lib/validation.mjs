@@ -1,3 +1,4 @@
+import {createHash} from 'node:crypto';
 export const ORIGIN = 'https://lowtmedicalclinic.com';
 const slug = /^\/(?:[a-z0-9]+(?:-[a-z0-9]+)*(?:\/[a-z0-9]+(?:-[a-z0-9]+)*)*)?$/;
 const validText = (v, max = 10000) => typeof v === 'string' && v.trim().length > 0 && v.length <= max;
@@ -34,8 +35,13 @@ export function validateRoutes(routes) {
   if (!seen.has('/')) throw new Error('Homepage required');
   return routes;
 }
+export function routeDigest(routes) {
+  validateRoutes(routes);
+  return createHash('sha256').update(JSON.stringify(routes),'utf8').digest('hex');
+}
 export function assertRelease(routes, release, suppliedId) {
   validateRoutes(routes);
   if (release?.approved !== true || !validText(release.id, 100) || !date(release.reviewedAt) || suppliedId !== release.id) throw new Error('Production release blocked: owner approval and matching release ID required');
   if (routes.some(r => r.status !== 'approved' || r.reviewedAt > release.reviewedAt)) throw new Error('Production release blocked: route review incomplete');
+  if (release.contentDigest !== routeDigest(routes)) throw new Error('Production release blocked: reviewed content digest differs');
 }
