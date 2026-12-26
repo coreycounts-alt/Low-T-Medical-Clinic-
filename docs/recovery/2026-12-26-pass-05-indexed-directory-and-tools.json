@@ -1,0 +1,1326 @@
+{
+  "schema_version": 1,
+  "asset_id": "LT-R04C-PUBLIC",
+  "retrieved_on": "2026-12-26",
+  "evidence_grade": "B_INDEXED_EXCERPT",
+  "status": "historical_evidence_only_not_for_production",
+  "source": "https://lowtmedicalclinic.com/fitness-directory",
+  "advertised_national_listings": 7091,
+  "observed_state_counts_sum": 7088,
+  "unreconciled_difference": 3,
+  "state_counts": [
+    {
+      "state": "CA",
+      "name": "California",
+      "count": 1064
+    },
+    {
+      "state": "TX",
+      "name": "Texas",
+      "count": 851
+    },
+    {
+      "state": "FL",
+      "name": "Florida",
+      "count": 510
+    },
+    {
+      "state": "AZ",
+      "name": "Arizona",
+      "count": 318
+    },
+    {
+      "state": "NC",
+      "name": "North Carolina",
+      "count": 267
+    },
+    {
+      "state": "NY",
+      "name": "New York",
+      "count": 266
+    },
+    {
+      "state": "OH",
+      "name": "Ohio",
+      "count": 236
+    },
+    {
+      "state": "GA",
+      "name": "Georgia",
+      "count": 195
+    },
+    {
+      "state": "TN",
+      "name": "Tennessee",
+      "count": 195
+    },
+    {
+      "state": "IL",
+      "name": "Illinois",
+      "count": 192
+    },
+    {
+      "state": "CO",
+      "name": "Colorado",
+      "count": 191
+    },
+    {
+      "state": "NV",
+      "name": "Nevada",
+      "count": 177
+    },
+    {
+      "state": "VA",
+      "name": "Virginia",
+      "count": 176
+    },
+    {
+      "state": "PA",
+      "name": "Pennsylvania",
+      "count": 160
+    },
+    {
+      "state": "WA",
+      "name": "Washington",
+      "count": 150
+    },
+    {
+      "state": "MI",
+      "name": "Michigan",
+      "count": 147
+    },
+    {
+      "state": "LA",
+      "name": "Louisiana",
+      "count": 130
+    },
+    {
+      "state": "MN",
+      "name": "Minnesota",
+      "count": 129
+    },
+    {
+      "state": "MO",
+      "name": "Missouri",
+      "count": 126
+    },
+    {
+      "state": "MA",
+      "name": "Massachusetts",
+      "count": 121
+    },
+    {
+      "state": "AL",
+      "name": "Alabama",
+      "count": 118
+    },
+    {
+      "state": "IN",
+      "name": "Indiana",
+      "count": 111
+    },
+    {
+      "state": "NJ",
+      "name": "New Jersey",
+      "count": 111
+    },
+    {
+      "state": "OK",
+      "name": "Oklahoma",
+      "count": 110
+    },
+    {
+      "state": "KS",
+      "name": "Kansas",
+      "count": 104
+    },
+    {
+      "state": "KY",
+      "name": "Kentucky",
+      "count": 101
+    },
+    {
+      "state": "NE",
+      "name": "Nebraska",
+      "count": 98
+    },
+    {
+      "state": "OR",
+      "name": "Oregon",
+      "count": 91
+    },
+    {
+      "state": "WI",
+      "name": "Wisconsin",
+      "count": 91
+    },
+    {
+      "state": "MD",
+      "name": "Maryland",
+      "count": 59
+    },
+    {
+      "state": "DC",
+      "name": "District of Columbia",
+      "count": 55
+    },
+    {
+      "state": "UT",
+      "name": "Utah",
+      "count": 53
+    },
+    {
+      "state": "NM",
+      "name": "New Mexico",
+      "count": 49
+    },
+    {
+      "state": "MS",
+      "name": "Mississippi",
+      "count": 42
+    },
+    {
+      "state": "SC",
+      "name": "South Carolina",
+      "count": 42
+    },
+    {
+      "state": "HI",
+      "name": "Hawaii",
+      "count": 39
+    },
+    {
+      "state": "AK",
+      "name": "Alaska",
+      "count": 34
+    },
+    {
+      "state": "CT",
+      "name": "Connecticut",
+      "count": 33
+    },
+    {
+      "state": "IA",
+      "name": "Iowa",
+      "count": 33
+    },
+    {
+      "state": "AR",
+      "name": "Arkansas",
+      "count": 27
+    },
+    {
+      "state": "ID",
+      "name": "Idaho",
+      "count": 22
+    },
+    {
+      "state": "RI",
+      "name": "Rhode Island",
+      "count": 22
+    },
+    {
+      "state": "SD",
+      "name": "South Dakota",
+      "count": 10
+    },
+    {
+      "state": "ND",
+      "name": "North Dakota",
+      "count": 9
+    },
+    {
+      "state": "NH",
+      "name": "New Hampshire",
+      "count": 6
+    },
+    {
+      "state": "DE",
+      "name": "Delaware",
+      "count": 5
+    },
+    {
+      "state": "VT",
+      "name": "Vermont",
+      "count": 3
+    },
+    {
+      "state": "WV",
+      "name": "West Virginia",
+      "count": 3
+    },
+    {
+      "state": "ME",
+      "name": "Maine",
+      "count": 2
+    },
+    {
+      "state": "MT",
+      "name": "Montana",
+      "count": 2
+    },
+    {
+      "state": "WY",
+      "name": "Wyoming",
+      "count": 2
+    }
+  ],
+  "featured_city_counts": [
+    {
+      "city": "Houston",
+      "state": "TX",
+      "count": 101
+    },
+    {
+      "city": "New York",
+      "state": "NY",
+      "count": 95
+    },
+    {
+      "city": "Chicago",
+      "state": "IL",
+      "count": 92
+    },
+    {
+      "city": "San Antonio",
+      "state": "TX",
+      "count": 89
+    },
+    {
+      "city": "Las Vegas",
+      "state": "NV",
+      "count": 89
+    },
+    {
+      "city": "Phoenix",
+      "state": "AZ",
+      "count": 87
+    },
+    {
+      "city": "Austin",
+      "state": "TX",
+      "count": 82
+    },
+    {
+      "city": "Charlotte",
+      "state": "NC",
+      "count": 82
+    },
+    {
+      "city": "Dallas",
+      "state": "TX",
+      "count": 81
+    },
+    {
+      "city": "Orlando",
+      "state": "FL",
+      "count": 78
+    },
+    {
+      "city": "Tampa",
+      "state": "FL",
+      "count": 76
+    },
+    {
+      "city": "Philadelphia",
+      "state": "PA",
+      "count": 75
+    }
+  ],
+  "city_hub_observations": [
+    {
+      "city": "Houston",
+      "state": "TX",
+      "count": 101,
+      "url": "https://lowtmedicalclinic.com/fitness-directory/texas/houston",
+      "index_crawl_label": "5 days ago",
+      "brands": [
+        {
+          "brand": "Planet Fitness",
+          "count": 21
+        },
+        {
+          "brand": "YMCA",
+          "count": 19
+        },
+        {
+          "brand": "EOS Fitness",
+          "count": 9
+        },
+        {
+          "brand": "Anytime Fitness",
+          "count": 8
+        },
+        {
+          "brand": "Crunch Fitness",
+          "count": 6
+        },
+        {
+          "brand": "Equinox",
+          "count": 6
+        },
+        {
+          "brand": "Orangetheory Fitness",
+          "count": 6
+        },
+        {
+          "brand": "Gold's Gym",
+          "count": 5
+        },
+        {
+          "brand": "LA Fitness",
+          "count": 5
+        },
+        {
+          "brand": "StretchLab",
+          "count": 4
+        },
+        {
+          "brand": "24 Hour Fitness",
+          "count": 3
+        },
+        {
+          "brand": "Burn Boot Camp",
+          "count": 3
+        },
+        {
+          "brand": "Life Time Fitness",
+          "count": 3
+        },
+        {
+          "brand": "F45 Training",
+          "count": 2
+        },
+        {
+          "brand": "Club Pilates",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "city": "Austin",
+      "state": "TX",
+      "count": 82,
+      "url": "https://lowtmedicalclinic.com/fitness-directory/texas/austin",
+      "index_crawl_label": "5 days ago",
+      "brands": [
+        {
+          "brand": "Planet Fitness",
+          "count": 13
+        },
+        {
+          "brand": "YMCA",
+          "count": 12
+        },
+        {
+          "brand": "Anytime Fitness",
+          "count": 11
+        },
+        {
+          "brand": "Crunch Fitness",
+          "count": 9
+        },
+        {
+          "brand": "Orangetheory Fitness",
+          "count": 6
+        },
+        {
+          "brand": "LA Fitness",
+          "count": 5
+        },
+        {
+          "brand": "Equinox",
+          "count": 4
+        },
+        {
+          "brand": "Gold's Gym",
+          "count": 4
+        },
+        {
+          "brand": "StretchLab",
+          "count": 4
+        },
+        {
+          "brand": "Burn Boot Camp",
+          "count": 3
+        },
+        {
+          "brand": "F45 Training",
+          "count": 3
+        },
+        {
+          "brand": "Life Time Fitness",
+          "count": 3
+        },
+        {
+          "brand": "24 Hour Fitness",
+          "count": 2
+        },
+        {
+          "brand": "EOS Fitness",
+          "count": 2
+        },
+        {
+          "brand": "Club Pilates",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "city": "Dallas",
+      "state": "TX",
+      "count": 81,
+      "url": "https://lowtmedicalclinic.com/fitness-directory/texas/dallas",
+      "index_crawl_label": "5 days ago",
+      "brands": [
+        {
+          "brand": "Planet Fitness",
+          "count": 17
+        },
+        {
+          "brand": "YMCA",
+          "count": 12
+        },
+        {
+          "brand": "Anytime Fitness",
+          "count": 9
+        },
+        {
+          "brand": "Crunch Fitness",
+          "count": 6
+        },
+        {
+          "brand": "Orangetheory Fitness",
+          "count": 6
+        },
+        {
+          "brand": "Equinox",
+          "count": 5
+        },
+        {
+          "brand": "LA Fitness",
+          "count": 5
+        },
+        {
+          "brand": "Gold's Gym",
+          "count": 4
+        },
+        {
+          "brand": "StretchLab",
+          "count": 4
+        },
+        {
+          "brand": "Burn Boot Camp",
+          "count": 3
+        },
+        {
+          "brand": "EOS Fitness",
+          "count": 3
+        },
+        {
+          "brand": "F45 Training",
+          "count": 2
+        },
+        {
+          "brand": "Life Time Fitness",
+          "count": 2
+        },
+        {
+          "brand": "24 Hour Fitness",
+          "count": 1
+        },
+        {
+          "brand": "Club Pilates",
+          "count": 1
+        },
+        {
+          "brand": "Restore Hyper Wellness",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "city": "Orlando",
+      "state": "FL",
+      "count": 78,
+      "url": "https://lowtmedicalclinic.com/fitness-directory/florida/orlando",
+      "index_crawl_label": "4 days ago",
+      "brands": [
+        {
+          "brand": "Planet Fitness",
+          "count": 16
+        },
+        {
+          "brand": "YMCA",
+          "count": 11
+        },
+        {
+          "brand": "Crunch Fitness",
+          "count": 10
+        },
+        {
+          "brand": "Anytime Fitness",
+          "count": 8
+        },
+        {
+          "brand": "Orangetheory Fitness",
+          "count": 6
+        },
+        {
+          "brand": "LA Fitness",
+          "count": 5
+        },
+        {
+          "brand": "Burn Boot Camp",
+          "count": 4
+        },
+        {
+          "brand": "Gold's Gym",
+          "count": 4
+        },
+        {
+          "brand": "StretchLab",
+          "count": 4
+        },
+        {
+          "brand": "EOS Fitness",
+          "count": 3
+        },
+        {
+          "brand": "Equinox",
+          "count": 3
+        },
+        {
+          "brand": "Life Time Fitness",
+          "count": 2
+        },
+        {
+          "brand": "CLUB4 Fitness",
+          "count": 1
+        },
+        {
+          "brand": "Genesis Health Clubs",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "city": "Tampa",
+      "state": "FL",
+      "count": 76,
+      "url": "https://lowtmedicalclinic.com/fitness-directory/florida/tampa",
+      "index_crawl_label": "6 days ago",
+      "brands": [
+        {
+          "brand": "Planet Fitness",
+          "count": 11
+        },
+        {
+          "brand": "YMCA",
+          "count": 11
+        },
+        {
+          "brand": "Anytime Fitness",
+          "count": 9
+        },
+        {
+          "brand": "Crunch Fitness",
+          "count": 9
+        },
+        {
+          "brand": "Orangetheory Fitness",
+          "count": 6
+        },
+        {
+          "brand": "Burn Boot Camp",
+          "count": 5
+        },
+        {
+          "brand": "LA Fitness",
+          "count": 5
+        },
+        {
+          "brand": "EOS Fitness",
+          "count": 4
+        },
+        {
+          "brand": "Gold's Gym",
+          "count": 4
+        },
+        {
+          "brand": "StretchLab",
+          "count": 4
+        },
+        {
+          "brand": "Equinox",
+          "count": 3
+        },
+        {
+          "brand": "Life Time Fitness",
+          "count": 3
+        },
+        {
+          "brand": "Club Pilates",
+          "count": 1
+        },
+        {
+          "brand": "F45 Training",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "city": "Miami",
+      "state": "FL",
+      "count": 65,
+      "url": "https://lowtmedicalclinic.com/fitness-directory/florida/miami",
+      "index_crawl_label": "4 days ago",
+      "brands": [
+        {
+          "brand": "Planet Fitness",
+          "count": 13
+        },
+        {
+          "brand": "YMCA",
+          "count": 8
+        },
+        {
+          "brand": "Anytime Fitness",
+          "count": 6
+        },
+        {
+          "brand": "Orangetheory Fitness",
+          "count": 6
+        },
+        {
+          "brand": "Crunch Fitness",
+          "count": 5
+        },
+        {
+          "brand": "Equinox",
+          "count": 5
+        },
+        {
+          "brand": "LA Fitness",
+          "count": 4
+        },
+        {
+          "brand": "Burn Boot Camp",
+          "count": 3
+        },
+        {
+          "brand": "Gold's Gym",
+          "count": 3
+        },
+        {
+          "brand": "Life Time Fitness",
+          "count": 3
+        },
+        {
+          "brand": "StretchLab",
+          "count": 3
+        },
+        {
+          "brand": "EOS Fitness",
+          "count": 2
+        },
+        {
+          "brand": "F45 Training",
+          "count": 2
+        },
+        {
+          "brand": "Barry's",
+          "count": 1
+        },
+        {
+          "brand": "Club Pilates",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "city": "Memphis",
+      "state": "TN",
+      "count": 41,
+      "url": "https://lowtmedicalclinic.com/fitness-directory/tennessee/memphis",
+      "index_crawl_label": "2 months ago",
+      "brands": [
+        {
+          "brand": "Planet Fitness",
+          "count": 9
+        },
+        {
+          "brand": "YMCA",
+          "count": 8
+        },
+        {
+          "brand": "Anytime Fitness",
+          "count": 4
+        },
+        {
+          "brand": "Crunch Fitness",
+          "count": 4
+        },
+        {
+          "brand": "Orangetheory Fitness",
+          "count": 4
+        },
+        {
+          "brand": "Burn Boot Camp",
+          "count": 2
+        },
+        {
+          "brand": "CLUB4 Fitness",
+          "count": 2
+        },
+        {
+          "brand": "Gold's Gym",
+          "count": 2
+        },
+        {
+          "brand": "LA Fitness",
+          "count": 2
+        },
+        {
+          "brand": "EOS Fitness",
+          "count": 1
+        },
+        {
+          "brand": "Equinox",
+          "count": 1
+        },
+        {
+          "brand": "Life Time Fitness",
+          "count": 1
+        },
+        {
+          "brand": "StretchLab",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "city": "Tallahassee",
+      "state": "FL",
+      "count": 20,
+      "url": "https://lowtmedicalclinic.com/fitness-directory/florida/tallahassee",
+      "index_crawl_label": "last month",
+      "brands": [
+        {
+          "brand": "Planet Fitness",
+          "count": 6
+        },
+        {
+          "brand": "Anytime Fitness",
+          "count": 5
+        },
+        {
+          "brand": "Crunch Fitness",
+          "count": 2
+        },
+        {
+          "brand": "YMCA",
+          "count": 2
+        },
+        {
+          "brand": "Burn Boot Camp",
+          "count": 1
+        },
+        {
+          "brand": "Gold's Gym",
+          "count": 1
+        },
+        {
+          "brand": "LA Fitness",
+          "count": 1
+        },
+        {
+          "brand": "Orangetheory Fitness",
+          "count": 1
+        },
+        {
+          "brand": "StretchLab",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "city": "St Petersburg",
+      "state": "FL",
+      "count": 35,
+      "url": "https://lowtmedicalclinic.com/fitness-directory/florida/st-petersburg",
+      "index_crawl_label": "2 months ago",
+      "brands": [
+        {
+          "brand": "YMCA",
+          "count": 7
+        },
+        {
+          "brand": "Anytime Fitness",
+          "count": 6
+        },
+        {
+          "brand": "Planet Fitness",
+          "count": 5
+        },
+        {
+          "brand": "Crunch Fitness",
+          "count": 4
+        },
+        {
+          "brand": "Orangetheory Fitness",
+          "count": 3
+        },
+        {
+          "brand": "Burn Boot Camp",
+          "count": 2
+        },
+        {
+          "brand": "Gold's Gym",
+          "count": 2
+        },
+        {
+          "brand": "LA Fitness",
+          "count": 2
+        },
+        {
+          "brand": "EOS Fitness",
+          "count": 1
+        },
+        {
+          "brand": "Equinox",
+          "count": 1
+        },
+        {
+          "brand": "Life Time Fitness",
+          "count": 1
+        },
+        {
+          "brand": "StretchLab",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "city": "Fort Lauderdale",
+      "state": "FL",
+      "count": 18,
+      "url": "https://lowtmedicalclinic.com/fitness-directory/florida/fort-lauderdale",
+      "index_crawl_label": "last month",
+      "brands": [
+        {
+          "brand": "Planet Fitness",
+          "count": 5
+        },
+        {
+          "brand": "YMCA",
+          "count": 3
+        },
+        {
+          "brand": "Anytime Fitness",
+          "count": 2
+        },
+        {
+          "brand": "Gold's Gym",
+          "count": 2
+        },
+        {
+          "brand": "Orangetheory Fitness",
+          "count": 2
+        },
+        {
+          "brand": "Burn Boot Camp",
+          "count": 1
+        },
+        {
+          "brand": "Crunch Fitness",
+          "count": 1
+        },
+        {
+          "brand": "LA Fitness",
+          "count": 1
+        },
+        {
+          "brand": "StretchLab",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "florida_state_excerpt": {
+    "source": "https://lowtmedicalclinic.com/fitness-directory/florida/tampa/ymca-tampa-bob-sierra-ymca-33624",
+    "reported_count": 510,
+    "reported_city_count": 87,
+    "observed_city_count": 79,
+    "observed_count_sum": 502,
+    "observed_cities": [
+      {
+        "city": "Orlando",
+        "count": 78
+      },
+      {
+        "city": "Tampa",
+        "count": 76
+      },
+      {
+        "city": "Miami",
+        "count": 65
+      },
+      {
+        "city": "Jacksonville",
+        "count": 48
+      },
+      {
+        "city": "St Petersburg",
+        "count": 35
+      },
+      {
+        "city": "Tallahassee",
+        "count": 20
+      },
+      {
+        "city": "Fort Lauderdale",
+        "count": 18
+      },
+      {
+        "city": "Hialeah",
+        "count": 14
+      },
+      {
+        "city": "Pembroke Pines",
+        "count": 7
+      },
+      {
+        "city": "Port St. Lucie",
+        "count": 7
+      },
+      {
+        "city": "Boca Raton",
+        "count": 6
+      },
+      {
+        "city": "Coral Springs",
+        "count": 5
+      },
+      {
+        "city": "Fort Myers",
+        "count": 5
+      },
+      {
+        "city": "Gainesville",
+        "count": 5
+      },
+      {
+        "city": "Melbourne",
+        "count": 5
+      },
+      {
+        "city": "Sarasota",
+        "count": 5
+      },
+      {
+        "city": "Cape Coral",
+        "count": 4
+      },
+      {
+        "city": "Kissimmee",
+        "count": 4
+      },
+      {
+        "city": "Winter Park",
+        "count": 4
+      },
+      {
+        "city": "Brandon",
+        "count": 3
+      },
+      {
+        "city": "Coral Gables",
+        "count": 3
+      },
+      {
+        "city": "Doral",
+        "count": 3
+      },
+      {
+        "city": "Land O' Lakes",
+        "count": 3
+      },
+      {
+        "city": "Miami Beach",
+        "count": 3
+      },
+      {
+        "city": "Miami Gardens",
+        "count": 3
+      },
+      {
+        "city": "Pensacola",
+        "count": 3
+      },
+      {
+        "city": "Riverview",
+        "count": 3
+      },
+      {
+        "city": "Sunrise",
+        "count": 3
+      },
+      {
+        "city": "Bradenton",
+        "count": 2
+      },
+      {
+        "city": "Casselberry",
+        "count": 2
+      },
+      {
+        "city": "Hallandale Beach",
+        "count": 2
+      },
+      {
+        "city": "Lake Mary",
+        "count": 2
+      },
+      {
+        "city": "Naples",
+        "count": 2
+      },
+      {
+        "city": "North Miami Beach",
+        "count": 2
+      },
+      {
+        "city": "Ocoee",
+        "count": 2
+      },
+      {
+        "city": "Orange Park",
+        "count": 2
+      },
+      {
+        "city": "Palm Beach Gardens",
+        "count": 2
+      },
+      {
+        "city": "Plantation",
+        "count": 2
+      },
+      {
+        "city": "The Villages",
+        "count": 2
+      },
+      {
+        "city": "Valrico",
+        "count": 2
+      },
+      {
+        "city": "Wellington",
+        "count": 2
+      },
+      {
+        "city": "Altamonte Springs",
+        "count": 1
+      },
+      {
+        "city": "Apollo Beach",
+        "count": 1
+      },
+      {
+        "city": "Apopka",
+        "count": 1
+      },
+      {
+        "city": "Atlantic Beach",
+        "count": 1
+      },
+      {
+        "city": "Aventura",
+        "count": 1
+      },
+      {
+        "city": "Boynton Beach",
+        "count": 1
+      },
+      {
+        "city": "Clearwater",
+        "count": 1
+      },
+      {
+        "city": "Clermont",
+        "count": 1
+      },
+      {
+        "city": "Cutler Bay",
+        "count": 1
+      },
+      {
+        "city": "Davie",
+        "count": 1
+      },
+      {
+        "city": "Daytona Beach",
+        "count": 1
+      },
+      {
+        "city": "Deltona",
+        "count": 1
+      },
+      {
+        "city": "Fruit Cove",
+        "count": 1
+      },
+      {
+        "city": "Greenacres",
+        "count": 1
+      },
+      {
+        "city": "Hialeah Gardens",
+        "count": 1
+      },
+      {
+        "city": "Hollywood",
+        "count": 1
+      },
+      {
+        "city": "Homestead",
+        "count": 1
+      },
+      {
+        "city": "Hudson",
+        "count": 1
+      },
+      {
+        "city": "Jacksonville Beach",
+        "count": 1
+      },
+      {
+        "city": "Kendall",
+        "count": 1
+      },
+      {
+        "city": "Lake Worth",
+        "count": 1
+      },
+      {
+        "city": "Lakeland",
+        "count": 1
+      },
+      {
+        "city": "Lutz",
+        "count": 1
+      },
+      {
+        "city": "Maitland",
+        "count": 1
+      },
+      {
+        "city": "Miramar",
+        "count": 1
+      },
+      {
+        "city": "New Port Richey",
+        "count": 1
+      },
+      {
+        "city": "Oakland Park",
+        "count": 1
+      },
+      {
+        "city": "PALM BCH GDNS",
+        "count": 1
+      },
+      {
+        "city": "Palm Beach",
+        "count": 1
+      },
+      {
+        "city": "Palm Harbor",
+        "count": 1
+      },
+      {
+        "city": "Parkland",
+        "count": 1
+      },
+      {
+        "city": "Parrish",
+        "count": 1
+      },
+      {
+        "city": "Pompano Beach",
+        "count": 1
+      },
+      {
+        "city": "Punta Gorda",
+        "count": 1
+      },
+      {
+        "city": "Saint Johns",
+        "count": 1
+      },
+      {
+        "city": "Saint Petersburg",
+        "count": 1
+      },
+      {
+        "city": "Seffner",
+        "count": 1
+      },
+      {
+        "city": "Seminole",
+        "count": 1
+      }
+    ],
+    "canonical_unverified": true
+  },
+  "legacy": {
+    "source": "https://lowtmedicalclinic.com/locations",
+    "advertised_count": 66,
+    "visible_rows_observed": 14
+  },
+  "other_public_routes": [
+    {
+      "url": "https://lowtmedicalclinic.com/labs/free-testosterone",
+      "kind": "lab_detail"
+    },
+    {
+      "url": "https://lowtmedicalclinic.com/labs/hrt-blood-panels",
+      "kind": "lab_panel"
+    },
+    {
+      "url": "https://lowtmedicalclinic.com/learn/normal-testosterone-by-age",
+      "kind": "historical_reference"
+    },
+    {
+      "url": "https://lowtmedicalclinic.com/learn/free-vs-total-testosterone",
+      "kind": "historical_reference"
+    },
+    {
+      "url": "https://lowtmedicalclinic.com/labs/learn/free-testosterone",
+      "kind": "lab_guide"
+    },
+    {
+      "url": "https://lowtmedicalclinic.com/labs/learn/total-testosterone",
+      "kind": "lab_guide"
+    },
+    {
+      "url": "https://lowtmedicalclinic.com/labs/learn/estriol",
+      "kind": "lab_guide"
+    },
+    {
+      "url": "https://lowtmedicalclinic.com/labs/learn/free-t3",
+      "kind": "lab_guide"
+    },
+    {
+      "url": "https://lowtmedicalclinic.com/symptoms/low-testosterone-symptoms-men",
+      "kind": "symptom_education"
+    }
+  ],
+  "restrictions": [
+    "Historical indexed values only; no current business listings or clinical claims.",
+    "Do not generate production routes from this evidence or interpret counts as unique verified businesses.",
+    "Generic address patterns detected; verify every listing from independent sources.",
+    "No private source archive, clinical algorithms, or individual record data included.",
+    "Original source code and complete listing inventory not acquired."
+  ]
+}
