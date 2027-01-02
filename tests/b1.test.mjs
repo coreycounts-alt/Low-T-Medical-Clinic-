@@ -1,0 +1,16 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {siteFiles, outputPath} from '../src/lib/site.mjs';
+const read=p=>readFileSync(new URL('../'+p,import.meta.url));
+const routes=JSON.parse(read('src/content/routes.json'));
+const release=JSON.parse(read('src/content/release.json'));
+const files=siteFiles(routes,release,read('src/styles/styles.css').toString(),{brandMark:read('src/assets/brand-mark.png')});
+test('B1 retains eight original draft routes and adds at least 14 preview routes',()=>{assert.ok(routes.length>=22);for(const path of ['/','/mens-hormone-therapy','/womens-hormone-therapy','/lab-testing','/about','/pricing','/contact','/privacy-policy'])assert.ok(routes.some(r=>r.path===path));assert.ok(routes.every(r=>r.status==='draft'&&!r.canonicalConfirmed));});
+test('B1 community taxonomy preserves 11 categories and 47 distinct source subforum identities',()=>{const c=routes.filter(r=>r.kind==='forum-category');assert.equal(c.length,11);const ids=c.flatMap(r=>r.subforums.map(s=>s.recoveryId));assert.equal(ids.length,47);assert.equal(new Set(ids).size,47);});
+test('B1 category links point to generated pages and preserve original labels',()=>{const hub=files.get('forum/index.html');for(const r of routes.filter(r=>r.kind==='forum-category')){assert.ok(hub.includes('href="'+r.path+'/"'));assert.ok(files.has(outputPath(r.path)));const p=files.get(outputPath(r.path));for(const sub of r.subforums)assert.ok(p.includes(sub.label.replaceAll('&','&amp;')));}});
+test('B1 library identifies all five original books as pending reviewed editions',()=>{const p=files.get('library/index.html');assert.equal(routes.filter(r=>r.kind==='book-detail'&&r.book.series==='Testosterone Essentials').length,5);assert.ok((p.match(/edition pending review/g)||[]).length>=5);assert.doesNotMatch(p,/Download now/);});
+test('B1 uses local derived brand mark without external image requests',()=>{assert.ok(Buffer.isBuffer(files.get('assets/brand-mark.png')));assert.match(files.get('index.html'),/src="\/assets\/brand-mark.png"/);});
+test('B1 holds former pricing route without offering or linking treatment pricing',()=>{assert.equal(routes.find(r=>r.path==='/pricing').group,'none');assert.doesNotMatch(files.get('index.html'),/href="\/pricing\/"/);assert.match(files.get('pricing/index.html'),/not current offers/);});
+test('B1 forum does not claim active posting or fabricate member activity',()=>{const p=files.get('forum/index.html');assert.match(p,/Posting and membership are not active/);assert.doesNotMatch(p,/<(?:form|script|input)\b|members online|last posted/i);});
+test('B1 release remains unapproved',()=>{assert.equal(release.approved,false);assert.throws(()=>siteFiles(routes,release,'',{production:true}),/Production release blocked/);});

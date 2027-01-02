@@ -1,3 +1,5 @@
+import {validateMedia} from './media-policy.mjs';
+import {validateDiscovery} from './discovery.mjs';
 import {createHash} from 'node:crypto';
 export const ORIGIN = 'https://lowtmedicalclinic.com';
 const slug = /^\/(?:[a-z0-9]+(?:-[a-z0-9]+)*(?:\/[a-z0-9]+(?:-[a-z0-9]+)*)*)?$/;
@@ -30,9 +32,16 @@ export function validateRoutes(routes) {
     if (!['draft','approved'].includes(r.status)) throw new Error('Invalid content status');
     if (typeof r.canonicalConfirmed !== 'boolean') throw new Error('Canonical review flag required');
     if (!Array.isArray(r.sections) || !r.sections.length || r.sections.some(s => !s || !validText(s.heading) || !validText(s.text))) throw new Error('Invalid sections on ' + r.path);
+    if (r.kind === 'education-tool' && !['energy-examples','nutrition-math'].includes(r.toolId)) throw new Error('Invalid educational math tool: '+r.path);
+    if (r.kind === 'book-detail') {
+      const b=r.book;
+      if (!b || !/^([A-Z]+)-[0-9]{2}$/.test(b.id) || !validText(b.title,120) || b.title!==r.title || !validText(b.series,80) || !/^\d{2}$/.test(b.volume) || !validText(b.subtitle,100) || !validText(b.description,240) || !validText(b.sourceId,40) || b.editionStatus!=='pending-review' || typeof b.fictionalNarrative!=='boolean' || !Array.isArray(b.chapters) || !b.chapters.length || b.chapters.some(c=>!validText(c,160))) throw new Error('Invalid book preview metadata: '+r.path);
+    }
     if (r.status === 'approved' && (!r.canonicalConfirmed || !validText(r.reviewRef, 100) || !date(r.reviewedAt))) throw new Error('Approved route lacks review evidence: ' + r.path);
   }
   if (!seen.has('/')) throw new Error('Homepage required');
+  validateDiscovery(routes);
+  validateMedia(routes);
   return routes;
 }
 export function routeDigest(routes) {
