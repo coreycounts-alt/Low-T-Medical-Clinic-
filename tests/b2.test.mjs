@@ -1,0 +1,17 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {siteFiles,outputPath} from '../src/lib/site.mjs';
+import {validateRoutes} from '../src/lib/validation.mjs';
+const read=p=>readFileSync(new URL('../'+p,import.meta.url));
+const routes=JSON.parse(read('src/content/routes.json')),release=JSON.parse(read('src/content/release.json'));
+const files=siteFiles(routes,release,read('src/styles/styles.css').toString(),{brandMark:read('src/assets/brand-mark.png')});
+const books=routes.filter(r=>r.kind==='book-detail');
+test('B2 adds exactly nine library draft routes and retains 22 B1 routes',()=>{assert.ok(routes.length>=31);assert.equal(books.length,6);assert.equal(routes.filter(r=>r.kind?.startsWith('library-')).length,3);assert.equal(routes.filter(r=>r.kind==='forum-category').length,11);assert.ok(routes.every(r=>r.status==='draft'&&!r.canonicalConfirmed));});
+test('five source book identities have nine original headings each; GLP-1 has seventeen',()=>{assert.equal(books.filter(r=>r.book.sourceId==='LT-EDU-07').length,5);for(const r of books)assert.equal(r.book.chapters.length,r.book.id==='GLP-01'?17:9);assert.equal(new Set(books.map(r=>r.book.id)).size,6);});
+test('all catalog detail links resolve and lead to a contents panel',()=>{const lib=files.get('library/index.html');for(const r of books){assert.ok(lib.includes('href="'+r.path+'/"'));const p=files.get(outputPath(r.path));assert.match(p,/Inside this guide/);assert.match(p,/Back to the library/);assert.equal((p.match(/<ol class="chapter-list">/g)||[]).length,1);}});
+test('catalog has six new typographic cover concepts and no unapproved download',()=>{const p=files.get('library/index.html');assert.equal((p.match(/class="cover cover-/g)||[]).length,6);for(const r of books){const p=files.get(outputPath(r.path));assert.match(p,/New cover concept/);assert.match(p,/edition pending review/);assert.doesNotMatch(p,/<a[^>]*download|href="[^"]+\.pdf"|Download now/i);if(r.book.fictionalNarrative)assert.match(p,/not a patient testimonial/);}});
+test('library collections resolve and preserve existing learning paths',()=>{const p=files.get('library/index.html');for(const path of ['/mens-hormone-therapy','/womens-hormone-therapy','/lab-testing','/library/research-and-answers','/library/webinars','/library/editorial-standards'])assert.ok(p.includes('href="'+path+'/"')&&files.has(outputPath(path)));});
+test('library metadata validation rejects missing chapters and fake release status',()=>{const bad=structuredClone(routes),b=bad.find(r=>r.kind==='book-detail').book;b.chapters=[];assert.throws(()=>validateRoutes(bad),/Invalid book preview metadata/);b.chapters=['test'];b.editionStatus='approved';assert.throws(()=>validateRoutes(bad),/Invalid book preview metadata/);});
+test('book chapter labels are escaped in rendered HTML',()=>{const x=structuredClone(routes),r=x.find(r=>r.kind==='book-detail');r.book.chapters[0]='<script>alert(1)</script>';const f=siteFiles(x,release,'');assert.match(f.get(outputPath(r.path)),/&lt;script&gt;alert/);assert.doesNotMatch(f.get(outputPath(r.path)),/<script>/);});
+test('no private archive links or manuscript downloads in built pages',()=>{for(const [p,v] of files)if(p.endsWith('.html'))assert.doesNotMatch(v,/drive\.google\.com|docs\.google\.com|private_editorial|BEGIN ORIGINAL INDEXED TEXT|<form\b|<script\b/i);assert.ok(![...files.keys()].some(x=>/\.pdf$|\.txt$/.test(x)&&x!=='robots.txt'));});

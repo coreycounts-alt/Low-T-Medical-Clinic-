@@ -8,6 +8,7 @@ export function createPreviewServer({dist,routes}) {
   validateRoutes(routes);
   const routeMap=new Map(routes.flatMap(r=>[[r.path,outputPath(r.path)],[r.path==='/'?'/':r.path+'/',outputPath(r.path)]]));
   const staticMap=new Map([['/assets/styles.css',['assets/styles.css','text/css; charset=utf-8']],['/robots.txt',['robots.txt','text/plain; charset=utf-8']]]);
+  staticMap.set('/assets/brand-mark.png',['assets/brand-mark.png','image/png']);
   const headers={...securityHeaders,'X-Robots-Tag':'noindex, nofollow','Cache-Control':'no-store'};
   return createServer(async (req,res)=>{
     if(!['GET','HEAD'].includes(req.method)){res.writeHead(405,{...headers,Allow:'GET, HEAD'});return res.end();}

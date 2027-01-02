@@ -4,159 +4,2691 @@
     "label": "Home",
     "group": "main",
     "title": "Low T Medical Clinic",
-    "description": "Explore the planned hormone health education website.",
-    "heading": "Hormone health. With clarity.",
-    "intro": "Explore the planned patient education and clinician-guided care resources for Low T Medical Clinic.",
+    "description": "An independent space for hormone health education and community.",
+    "heading": "Better questions.\nBetter understanding.",
+    "intro": "A new independent home for men’s and women’s hormone health education, thoughtful discussion and the science behind the questions that matter.",
     "sections": [
       {
-        "heading": "Education and qualified review",
-        "text": "The website is being developed to explain men's and women's hormone health, laboratory testing and the role of qualified clinical review."
+        "heading": "Knowledge comes first",
+        "text": "Explore the science, understand common terms and make room for thoughtful questions. Our education and community resources are designed to support informed conversations with qualified healthcare professionals."
       }
     ],
     "status": "draft",
     "canonicalConfirmed": false,
     "reviewRef": null,
     "reviewedAt": null,
-    "provenance": "new-preview-copy; historical path candidate"
+    "provenance": "F: new educational preview copy; historical route candidate"
+  },
+  {
+    "path": "/forum",
+    "label": "Community",
+    "group": "main",
+    "title": "Community forum",
+    "description": "Browse the planned hormone health discussion boards.",
+    "heading": "The community",
+    "intro": "A place for thoughtful questions, shared learning and constructive discussion. Browse the recovered category structure in this private preview.",
+    "sections": [
+      {
+        "heading": "A better discussion starts here",
+        "text": "Stay curious, respect privacy, and distinguish experience from evidence. Posting and membership are not active in this preview."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "F: new private preview; source-based structure, no claim of original copy",
+    "kind": "forum-index",
+    "indexPolicy": "exclude"
+  },
+  {
+    "path": "/library",
+    "label": "Library",
+    "group": "main",
+    "title": "Educational library",
+    "description": "Discover the planned books and educational resources.",
+    "heading": "The Low T library",
+    "intro": "Explore our original manuscript collection and the learning resources being prepared for independent review.",
+    "sections": [
+      {
+        "heading": "Read with context",
+        "text": "This preview contains book descriptions and original chapter-title inventories. The full educational editions will be available only after review. No medical services or individualized advice are offered."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "F: new private preview; source-based structure, no claim of original copy",
+    "kind": "library",
+    "indexPolicy": "exclude"
   },
   {
     "path": "/mens-hormone-therapy",
-    "label": "Men's hormones",
+    "label": "Men",
     "group": "main",
     "title": "Men's hormone health",
-    "description": "Planned educational resources about men's hormone health.",
+    "description": "Explore men’s hormone health, testosterone and evidence literacy.",
     "heading": "Men's hormone health",
-    "intro": "Learn how hormone health can be discussed with a qualified clinician.",
+    "intro": "Learn the language of hormone health, from testosterone and laboratory terminology to questions worth discussing with a qualified clinician.",
     "sections": [
       {
-        "heading": "Clinical review comes first",
-        "text": "Symptoms alone do not establish a diagnosis. Individual evaluation, appropriate testing and clinical judgment determine whether care is appropriate."
+        "heading": "Start with the essentials",
+        "text": "Explore definitions, research context and questions to bring to a qualified healthcare professional. No assessment or treatment is provided here."
+      },
+      {
+        "heading": "Continue learning",
+        "text": "Browse the library or the hormone education discussions in the community."
       }
     ],
     "status": "draft",
     "canonicalConfirmed": false,
     "reviewRef": null,
     "reviewedAt": null,
-    "provenance": "new-preview-copy; historical path candidate"
+    "provenance": "F: new educational preview copy; historical route candidate"
   },
   {
     "path": "/womens-hormone-therapy",
-    "label": "Women's hormones",
+    "label": "Women",
     "group": "main",
     "title": "Women's hormone health",
-    "description": "Planned educational resources about women's hormone health.",
+    "description": "Explore women’s hormone health and life-stage education.",
     "heading": "Women's hormone health",
-    "intro": "An educational starting point for discussing hormone health with a qualified clinician.",
+    "intro": "A place to learn about hormone health throughout adulthood, with room for nuanced questions and evidence-based discussions.",
     "sections": [
       {
-        "heading": "Individualized evaluation",
-        "text": "Clinical history, symptoms and appropriate testing may inform an individualized discussion. This preview does not assess treatment eligibility."
+        "heading": "Understand the context",
+        "text": "Explore life stages, common hormone terminology and the role of individualized clinical evaluation. The planned educational guides require review before publication."
+      },
+      {
+        "heading": "Continue learning",
+        "text": "Find related community topics and the educational library."
       }
     ],
     "status": "draft",
     "canonicalConfirmed": false,
     "reviewRef": null,
     "reviewedAt": null,
-    "provenance": "new-preview-copy; historical path candidate"
+    "provenance": "F: new educational preview copy; historical route candidate"
   },
   {
     "path": "/lab-testing",
     "label": "Lab education",
     "group": "main",
     "title": "Laboratory education",
-    "description": "Learn about the role of laboratory testing in clinician-guided care.",
+    "description": "Learn laboratory terminology, units and how to ask informed questions.",
     "heading": "Laboratory education",
-    "intro": "Laboratory results can be one part of a qualified clinical assessment.",
+    "intro": "Understand what laboratory reports describe and why the interpretation of results depends on context.",
     "sections": [
       {
-        "heading": "Interpretation in context",
-        "text": "A lab value should be considered with the clinical history and other relevant information. No lab results are requested or stored by this preview."
+        "heading": "Read the terminology",
+        "text": "Explore marker names, units, reference intervals and questions for your healthcare professional. This preview does not accept or interpret individual results."
       }
     ],
     "status": "draft",
     "canonicalConfirmed": false,
     "reviewRef": null,
     "reviewedAt": null,
-    "provenance": "new-preview-copy; historical path candidate"
+    "provenance": "F: new educational preview copy; historical route candidate"
   },
   {
     "path": "/about",
     "label": "About",
-    "group": "main",
-    "title": "About Low T Medical Clinic",
-    "description": "Planned information about Low T Medical Clinic.",
-    "heading": "About Low T Medical Clinic",
-    "intro": "This page will describe the clinic's approved care model and verified operational information.",
-    "sections": [
-      {
-        "heading": "Information pending review",
-        "text": "Provider details, location availability and program descriptions will be added after verification."
-      }
-    ],
-    "status": "draft",
-    "canonicalConfirmed": false,
-    "reviewRef": null,
-    "reviewedAt": null,
-    "provenance": "new-preview-copy; historical path candidate"
-  },
-  {
-    "path": "/pricing",
-    "label": "Pricing",
     "group": "footer",
-    "title": "Program pricing",
-    "description": "Program pricing information pending verification.",
-    "heading": "Program pricing",
-    "intro": "Current program pricing and inclusions have not been approved for this preview.",
+    "title": "About Low T Medical Clinic",
+    "description": "About the independent Low T educational platform.",
+    "heading": "About Low T",
+    "intro": "Low T Medical Clinic is being reimagined as an independent education, community and media platform.",
     "sections": [
       {
-        "heading": "No payment collection",
-        "text": "This development site does not accept payments or reservations."
+        "heading": "Our direction",
+        "text": "The platform is not an operating medical practice. It will bring together carefully reviewed educational resources and a moderated space for discussion."
+      },
+      {
+        "heading": "Editorial independence",
+        "text": "Editorial decisions should remain separate from advertising and sponsorship. Author, reviewer and conflict-of-interest information must be verified before publication."
       }
     ],
     "status": "draft",
     "canonicalConfirmed": false,
     "reviewRef": null,
     "reviewedAt": null,
-    "provenance": "new-preview-copy; historical path candidate"
+    "provenance": "F: new educational preview copy; historical route candidate"
   },
   {
     "path": "/contact",
     "label": "Contact",
-    "group": "main",
+    "group": "footer",
     "title": "Contact",
-    "description": "Contact information pending verification.",
+    "description": "Contact information for the independent education platform.",
     "heading": "Contact",
-    "intro": "Verified contact channels will be added before public launch.",
+    "intro": "Editorial contact channels will be confirmed before release.",
     "sections": [
       {
-        "heading": "No clinical intake",
-        "text": "Do not submit personal or medical information through this development site."
+        "heading": "Do not send medical records",
+        "text": "This preview contains no contact submission form, medical intake or clinical service. Please do not share personal health information."
       }
     ],
     "status": "draft",
     "canonicalConfirmed": false,
     "reviewRef": null,
     "reviewedAt": null,
-    "provenance": "new-preview-copy; historical path candidate"
+    "provenance": "F: new educational preview copy; historical route candidate"
   },
   {
     "path": "/privacy-policy",
     "label": "Privacy",
     "group": "footer",
     "title": "Privacy information",
-    "description": "Privacy information for the development scaffold.",
+    "description": "Draft privacy information for the independent educational platform.",
     "heading": "Privacy information",
-    "intro": "This is not a final privacy policy for the operating practice.",
+    "intro": "Privacy information for this private review build, pending final policy review.",
     "sections": [
       {
-        "heading": "Development scope",
-        "text": "The scaffold contains no clinical intake forms, patient account features or payment collection. Hosting providers may process ordinary technical request information. A reviewed privacy notice is required before launch."
+        "heading": "This preview",
+        "text": "The local preview does not provide accounts, post submission, clinical intake, analytics, payments or third-party advertising. A reviewed privacy notice is required before any public launch."
+      },
+      {
+        "heading": "Future community controls",
+        "text": "Before user posting is introduced, establish clear consent, moderation, account security, retention and deletion controls."
       }
     ],
     "status": "draft",
     "canonicalConfirmed": false,
     "reviewRef": null,
     "reviewedAt": null,
-    "provenance": "new-preview-copy; historical path candidate"
+    "provenance": "F: new educational preview copy; historical route candidate"
+  },
+  {
+    "path": "/pricing",
+    "label": "Legacy pricing",
+    "group": "none",
+    "title": "Legacy pricing information",
+    "description": "Historical pricing route held for review.",
+    "heading": "Pricing information",
+    "intro": "The new independent education platform does not offer medical treatment memberships or accept treatment payments.",
+    "sections": [
+      {
+        "heading": "Legacy page",
+        "text": "This draft route is retained for migration review. Historical medical-practice prices are not current offers."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "F: new educational preview copy; historical route candidate",
+    "indexPolicy": "exclude"
+  },
+  {
+    "path": "/forum/guidelines",
+    "label": "Guidelines",
+    "group": "none",
+    "title": "Community guidelines",
+    "description": "Review the proposed rules for constructive discussion.",
+    "heading": "Community guidelines",
+    "intro": "Draft house rules for an independent educational community.",
+    "sections": [
+      {
+        "heading": "Protect personal information",
+        "text": "Do not share identifying medical records, lab reports with identifiers, or another person’s private information."
+      },
+      {
+        "heading": "Keep discussion educational",
+        "text": "Discuss research and personal experiences respectfully. Do not request or provide personalized prescribing, treatment eligibility, or drug dosing instructions. Do not buy or sell prescription drugs here."
+      },
+      {
+        "heading": "Be accurate and respectful",
+        "text": "Distinguish anecdotes from evidence, disclose relevant commercial interests, and avoid harassment, impersonation or unsupported claims."
+      },
+      {
+        "heading": "Reporting and moderation",
+        "text": "A future release must provide genuine report and moderation controls. This preview cannot accept posts or reports."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "F: new private preview; source-based structure, no claim of original copy",
+    "kind": "guidelines"
+  },
+  {
+    "path": "/forum/start-here",
+    "label": "Start Here",
+    "group": "none",
+    "title": "Start Here | Community",
+    "description": "Orient yourself to the community and its rules.",
+    "heading": "Start Here",
+    "intro": "Orient yourself to the community and its rules.",
+    "sections": [
+      {
+        "heading": "Discussion boards",
+        "text": "The following boards are planned. No original thread bodies or member activity are displayed in this preview."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "F: new private preview; source-based structure, no claim of original copy",
+    "kind": "forum-category",
+    "recoveryId": "F-01",
+    "historicalLabel": "Start Here",
+    "subforums": [
+      {
+        "recoveryId": "F-01-S01",
+        "label": "Welcome and Announcements"
+      },
+      {
+        "recoveryId": "F-01-S02",
+        "label": "Community Guidelines and Rules"
+      },
+      {
+        "recoveryId": "F-01-S03",
+        "label": "Introduce Yourself"
+      },
+      {
+        "recoveryId": "F-01-S04",
+        "label": "How to Use This Forum"
+      }
+    ],
+    "indexPolicy": "exclude"
+  },
+  {
+    "path": "/forum/hormone-optimization",
+    "label": "Hormone Optimization",
+    "group": "none",
+    "title": "Hormone Optimization | Community",
+    "description": "Learn and discuss hormone science, terminology and research.",
+    "heading": "Hormone Optimization",
+    "intro": "Learn and discuss hormone science, terminology and research.",
+    "sections": [
+      {
+        "heading": "Discussion boards",
+        "text": "The following boards are planned. No original thread bodies or member activity are displayed in this preview."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "F: new private preview; source-based structure, no claim of original copy",
+    "kind": "forum-category",
+    "recoveryId": "F-02",
+    "historicalLabel": "Hormone Optimization",
+    "subforums": [
+      {
+        "recoveryId": "F-02-S01",
+        "label": "TRT Discussion"
+      },
+      {
+        "recoveryId": "F-02-S02",
+        "label": "Womens BHRT Discussion"
+      },
+      {
+        "recoveryId": "F-02-S03",
+        "label": "Sexual Health"
+      },
+      {
+        "recoveryId": "F-02-S04",
+        "label": "Fertility and Hormones"
+      },
+      {
+        "recoveryId": "F-02-S05",
+        "label": "Thyroid Health"
+      },
+      {
+        "recoveryId": "F-02-S06",
+        "label": "Estrogen Management"
+      }
+    ],
+    "indexPolicy": "exclude"
+  },
+  {
+    "path": "/forum/medical-weight-loss",
+    "label": "Medical Weight Loss",
+    "group": "none",
+    "title": "Medical Weight Loss | Community",
+    "description": "Discuss research, nutrition and metabolic health in an educational context.",
+    "heading": "Medical Weight Loss",
+    "intro": "Discuss research, nutrition and metabolic health in an educational context.",
+    "sections": [
+      {
+        "heading": "Discussion boards",
+        "text": "The following boards are planned. No original thread bodies or member activity are displayed in this preview."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "F: new private preview; source-based structure, no claim of original copy",
+    "kind": "forum-category",
+    "recoveryId": "F-03",
+    "historicalLabel": "Medical Weight Loss",
+    "subforums": [
+      {
+        "recoveryId": "F-03-S01",
+        "label": "GLP-1 Medication Discussion"
+      },
+      {
+        "recoveryId": "F-03-S02",
+        "label": "Dual Incretin Therapy Discussion"
+      },
+      {
+        "recoveryId": "F-03-S03",
+        "label": "Metabolic Health"
+      },
+      {
+        "recoveryId": "F-03-S04",
+        "label": "Nutrition and Weight Management"
+      },
+      {
+        "recoveryId": "F-03-S05",
+        "label": "Body Composition"
+      }
+    ],
+    "indexPolicy": "exclude"
+  },
+  {
+    "path": "/forum/lab-panels-and-biomarkers",
+    "label": "Lab Panels and Biomarkers",
+    "group": "none",
+    "title": "Lab Panels and Biomarkers | Community",
+    "description": "Explore the language of laboratory education, without submitting individual results.",
+    "heading": "Lab Panels and Biomarkers",
+    "intro": "Explore the language of laboratory education, without submitting individual results.",
+    "sections": [
+      {
+        "heading": "Discussion boards",
+        "text": "The following boards are planned. No original thread bodies or member activity are displayed in this preview."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "F: new private preview; source-based structure, no claim of original copy",
+    "kind": "forum-category",
+    "recoveryId": "F-04",
+    "historicalLabel": "Lab Panels and Biomarkers",
+    "subforums": [
+      {
+        "recoveryId": "F-04-S01",
+        "label": "Blood Work Discussion"
+      },
+      {
+        "recoveryId": "F-04-S02",
+        "label": "Lab Interpretation Education"
+      },
+      {
+        "recoveryId": "F-04-S03",
+        "label": "Biomarker Deep Dives"
+      },
+      {
+        "recoveryId": "F-04-S04",
+        "label": "Lab Posting Templates"
+      },
+      {
+        "recoveryId": "F-04-S05",
+        "label": "Inflammation and Inflammatory Markers"
+      }
+    ],
+    "indexPolicy": "exclude"
+  },
+  {
+    "path": "/forum/wellness-injections",
+    "label": "Wellness Injections",
+    "group": "none",
+    "title": "Wellness Injections | Community",
+    "description": "A discussion area for evidence, uncertainty and safety, not a medication marketplace.",
+    "heading": "Wellness Injections",
+    "intro": "A discussion area for evidence, uncertainty and safety, not a medication marketplace.",
+    "sections": [
+      {
+        "heading": "Discussion boards",
+        "text": "The following boards are planned. No original thread bodies or member activity are displayed in this preview."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "F: new private preview; source-based structure, no claim of original copy",
+    "kind": "forum-category",
+    "recoveryId": "F-05",
+    "historicalLabel": "Wellness Injections",
+    "subforums": [
+      {
+        "recoveryId": "F-05-S01",
+        "label": "NAD+ Discussion"
+      },
+      {
+        "recoveryId": "F-05-S02",
+        "label": "Glutathione Discussion"
+      },
+      {
+        "recoveryId": "F-05-S03",
+        "label": "B Vitamin Injections"
+      },
+      {
+        "recoveryId": "F-05-S04",
+        "label": "Lipotropic Injections"
+      }
+    ],
+    "indexPolicy": "exclude"
+  },
+  {
+    "path": "/forum/protocol-discussions",
+    "label": "Protocol Discussions",
+    "group": "none",
+    "title": "Protocol Discussions | Community",
+    "description": "Discuss general research and questions for clinicians, not individual treatment instructions.",
+    "heading": "Protocol Discussions",
+    "intro": "Discuss general research and questions for clinicians, not individual treatment instructions.",
+    "sections": [
+      {
+        "heading": "Discussion boards",
+        "text": "The following boards are planned. No original thread bodies or member activity are displayed in this preview."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "F: new private preview; source-based structure, no claim of original copy",
+    "kind": "forum-category",
+    "recoveryId": "F-06",
+    "historicalLabel": "Protocol Discussions",
+    "subforums": [
+      {
+        "recoveryId": "F-06-S01",
+        "label": "Optimization Strategies"
+      },
+      {
+        "recoveryId": "F-06-S02",
+        "label": "Protocol Adjustments"
+      },
+      {
+        "recoveryId": "F-06-S03",
+        "label": "Combination Therapy Education"
+      },
+      {
+        "recoveryId": "F-06-S04",
+        "label": "Aging and Longevity"
+      }
+    ],
+    "indexPolicy": "exclude"
+  },
+  {
+    "path": "/forum/results-and-logs",
+    "label": "Results and Logs",
+    "group": "none",
+    "title": "Results and Logs | Community",
+    "description": "Planned educational discussion topics with strict privacy safeguards.",
+    "heading": "Results and Logs",
+    "intro": "Planned educational discussion topics with strict privacy safeguards.",
+    "sections": [
+      {
+        "heading": "Discussion boards",
+        "text": "The following boards are planned. No original thread bodies or member activity are displayed in this preview."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "F: new private preview; source-based structure, no claim of original copy",
+    "kind": "forum-category",
+    "recoveryId": "F-07",
+    "historicalLabel": "Results and Logs",
+    "subforums": [
+      {
+        "recoveryId": "F-07-S01",
+        "label": "Lab Result Logs"
+      },
+      {
+        "recoveryId": "F-07-S02",
+        "label": "Progress Journals"
+      },
+      {
+        "recoveryId": "F-07-S03",
+        "label": "Before and After Discussion"
+      }
+    ],
+    "indexPolicy": "exclude"
+  },
+  {
+    "path": "/forum/symptoms-and-troubleshooting",
+    "label": "Symptoms and Troubleshooting",
+    "group": "none",
+    "title": "Symptoms and Troubleshooting | Community",
+    "description": "Explore general educational questions about symptoms and wellbeing.",
+    "heading": "Symptoms and Troubleshooting",
+    "intro": "Explore general educational questions about symptoms and wellbeing.",
+    "sections": [
+      {
+        "heading": "Discussion boards",
+        "text": "The following boards are planned. No original thread bodies or member activity are displayed in this preview."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "F: new private preview; source-based structure, no claim of original copy",
+    "kind": "forum-category",
+    "recoveryId": "F-08",
+    "historicalLabel": "Symptoms and Troubleshooting",
+    "subforums": [
+      {
+        "recoveryId": "F-08-S01",
+        "label": "Symptom Discussion"
+      },
+      {
+        "recoveryId": "F-08-S02",
+        "label": "Side Effect Education"
+      },
+      {
+        "recoveryId": "F-08-S03",
+        "label": "Energy and Fatigue"
+      },
+      {
+        "recoveryId": "F-08-S04",
+        "label": "Sleep Optimization"
+      },
+      {
+        "recoveryId": "F-08-S05",
+        "label": "Cognitive Health"
+      },
+      {
+        "recoveryId": "F-08-S06",
+        "label": "Stress Management"
+      }
+    ],
+    "indexPolicy": "exclude"
+  },
+  {
+    "path": "/forum/community-discussion",
+    "label": "Community Discussion",
+    "group": "none",
+    "title": "Community Discussion | Community",
+    "description": "Connect around movement, lifestyle and everyday wellbeing.",
+    "heading": "Community Discussion",
+    "intro": "Connect around movement, lifestyle and everyday wellbeing.",
+    "sections": [
+      {
+        "heading": "Discussion boards",
+        "text": "The following boards are planned. No original thread bodies or member activity are displayed in this preview."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "F: new private preview; source-based structure, no claim of original copy",
+    "kind": "forum-category",
+    "recoveryId": "F-09",
+    "historicalLabel": "Community Discussion",
+    "subforums": [
+      {
+        "recoveryId": "F-09-S01",
+        "label": "Fitness and Training"
+      },
+      {
+        "recoveryId": "F-09-S02",
+        "label": "Lifestyle and Wellness"
+      },
+      {
+        "recoveryId": "F-09-S03",
+        "label": "Recovery and Mobility"
+      },
+      {
+        "recoveryId": "F-09-S04",
+        "label": "Supplements Discussion"
+      }
+    ],
+    "indexPolicy": "exclude"
+  },
+  {
+    "path": "/forum/ask-the-clinic",
+    "label": "Ask Low T",
+    "group": "none",
+    "title": "Ask Low T | Community",
+    "description": "General education questions, not a medical consultation.",
+    "heading": "Ask Low T",
+    "intro": "General education questions, not a medical consultation.",
+    "sections": [
+      {
+        "heading": "Discussion boards",
+        "text": "The following boards are planned. No original thread bodies or member activity are displayed in this preview."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "F: new private preview; source-based structure, no claim of original copy",
+    "kind": "forum-category",
+    "recoveryId": "F-10",
+    "historicalLabel": "Ask the Clinic",
+    "subforums": [
+      {
+        "recoveryId": "F-10-S01",
+        "label": "General Questions"
+      },
+      {
+        "recoveryId": "F-10-S02",
+        "label": "Lab and Testing Questions"
+      },
+      {
+        "recoveryId": "F-10-S03",
+        "label": "Program FAQs"
+      }
+    ],
+    "indexPolicy": "exclude"
+  },
+  {
+    "path": "/forum/fun-community",
+    "label": "Fun Community",
+    "group": "none",
+    "title": "Fun Community | Community",
+    "description": "A planned place for conversation beyond hormone education.",
+    "heading": "Fun Community",
+    "intro": "A planned place for conversation beyond hormone education.",
+    "sections": [
+      {
+        "heading": "Discussion boards",
+        "text": "The following boards are planned. No original thread bodies or member activity are displayed in this preview."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "F: new private preview; source-based structure, no claim of original copy",
+    "kind": "forum-category",
+    "recoveryId": "F-11",
+    "historicalLabel": "Fun Community",
+    "subforums": [
+      {
+        "recoveryId": "F-11-S01",
+        "label": "Off Topic Lounge"
+      },
+      {
+        "recoveryId": "F-11-S02",
+        "label": "Member Milestones"
+      },
+      {
+        "recoveryId": "F-11-S03",
+        "label": "Motivation and Mindset"
+      }
+    ],
+    "indexPolicy": "exclude"
+  },
+  {
+    "path": "/library/books/do-i-have-low-testosterone",
+    "label": "Do I Have Low Testosterone?",
+    "group": "none",
+    "title": "Do I Have Low Testosterone?",
+    "description": "A guide to understanding symptoms, testing terminology and questions for a qualified clinician.",
+    "heading": "Do I Have Low Testosterone?",
+    "intro": "A guide to understanding symptoms, testing terminology and questions for a qualified clinician.",
+    "sections": [
+      {
+        "heading": "Edition status",
+        "text": "The original manuscript is preserved in the private archive. An updated, independently reviewed edition is not yet available to read or download."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "F: new catalog preview; original source-title metadata where identified; new route candidate",
+    "kind": "book-detail",
+    "book": {
+      "id": "TE-01",
+      "title": "Do I Have Low Testosterone?",
+      "slug": "do-i-have-low-testosterone",
+      "series": "Testosterone Essentials",
+      "volume": "01",
+      "description": "A guide to understanding symptoms, testing terminology and questions for a qualified clinician.",
+      "subtitle": "Understanding the signs",
+      "chapters": [
+        "The Thursday That Felt Like Monday",
+        "What Testosterone Actually Does",
+        "The Symptoms That Matter - and the Ones That Mislead",
+        "The Two-Test Rule",
+        "Why a Low Number Is Only the Beginning",
+        "When TRT May Make Sense",
+        "Your Next-Step Checklist",
+        "Common Questions",
+        "Sources & Further Reading"
+      ],
+      "fictionalNarrative": true,
+      "editionStatus": "pending-review",
+      "sourceId": "LT-EDU-07"
+    },
+    "indexPolicy": "exclude"
+  },
+  {
+    "path": "/library/books/what-can-testosterone-really-do",
+    "label": "What Can Testosterone Really Do for You?",
+    "group": "none",
+    "title": "What Can Testosterone Really Do for You?",
+    "description": "An exploration of the evidence, expectations and uncertainties surrounding testosterone therapy.",
+    "heading": "What Can Testosterone Really Do for You?",
+    "intro": "An exploration of the evidence, expectations and uncertainties surrounding testosterone therapy.",
+    "sections": [
+      {
+        "heading": "Edition status",
+        "text": "The original manuscript is preserved in the private archive. An updated, independently reviewed edition is not yet available to read or download."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "F: new catalog preview; original source-title metadata where identified; new route candidate",
+    "kind": "book-detail",
+    "book": {
+      "id": "TE-02",
+      "title": "What Can Testosterone Really Do for You?",
+      "slug": "what-can-testosterone-really-do",
+      "series": "Testosterone Essentials",
+      "volume": "02",
+      "description": "An exploration of the evidence, expectations and uncertainties surrounding testosterone therapy.",
+      "subtitle": "Evidence and expectations",
+      "chapters": [
+        "The Bench Press and the Birthday Candle",
+        "What Does 'Benefit' Actually Mean?",
+        "Sex Drive, Erections, and the Important Difference",
+        "Muscle, Strength, and the Work You Still Have to Do",
+        "Energy, Mood, and Brain Fog",
+        "Bone, Blood, and the Longer View",
+        "A Realistic Treatment Conversation",
+        "A Benefits-and-Expectations Worksheet",
+        "Sources & Further Reading"
+      ],
+      "fictionalNarrative": true,
+      "editionStatus": "pending-review",
+      "sourceId": "LT-EDU-07"
+    },
+    "indexPolicy": "exclude"
+  },
+  {
+    "path": "/library/books/is-testosterone-therapy-safe",
+    "label": "Is Testosterone Replacement Therapy Safe?",
+    "group": "none",
+    "title": "Is Testosterone Replacement Therapy Safe?",
+    "description": "A guide to questions about safety, monitoring and decisions to discuss with a clinician.",
+    "heading": "Is Testosterone Replacement Therapy Safe?",
+    "intro": "A guide to questions about safety, monitoring and decisions to discuss with a clinician.",
+    "sections": [
+      {
+        "heading": "Edition status",
+        "text": "The original manuscript is preserved in the private archive. An updated, independently reviewed edition is not yet available to read or download."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "F: new catalog preview; original source-title metadata where identified; new route candidate",
+    "kind": "book-detail",
+    "book": {
+      "id": "TE-03",
+      "title": "Is Testosterone Replacement Therapy Safe?",
+      "slug": "is-testosterone-therapy-safe",
+      "series": "Testosterone Essentials",
+      "volume": "03",
+      "description": "A guide to questions about safety, monitoring and decisions to discuss with a clinician.",
+      "subtitle": "Safety and context",
+      "chapters": [
+        "The Search That Kept Alex Awake",
+        "Start With the Right Question",
+        "Heart Health: What the Big Trial Found",
+        "Fertility: The Risk Men Often Miss",
+        "Blood Counts, Blood Pressure, and Sleep",
+        "Prostate, Hair, Skin, and Breast Symptoms",
+        "What Responsible Monitoring Looks Like",
+        "Nine Questions Before Starting TRT",
+        "Sources & Further Reading"
+      ],
+      "fictionalNarrative": true,
+      "editionStatus": "pending-review",
+      "sourceId": "LT-EDU-07"
+    },
+    "indexPolicy": "exclude"
+  },
+  {
+    "path": "/library/books/testosterone-and-glp-1s",
+    "label": "Testosterone & GLP-1s: Can They Work Together?",
+    "group": "none",
+    "title": "Testosterone & GLP-1s: Can They Work Together?",
+    "description": "An exploration of the relationship between hormone health, weight management and body composition.",
+    "heading": "Testosterone & GLP-1s: Can They Work Together?",
+    "intro": "An exploration of the relationship between hormone health, weight management and body composition.",
+    "sections": [
+      {
+        "heading": "Edition status",
+        "text": "The original manuscript is preserved in the private archive. An updated, independently reviewed edition is not yet available to read or download."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "F: new catalog preview; original source-title metadata where identified; new route candidate",
+    "kind": "book-detail",
+    "book": {
+      "id": "TE-04",
+      "title": "Testosterone & GLP-1s: Can They Work Together?",
+      "slug": "testosterone-and-glp-1s",
+      "series": "Testosterone Essentials",
+      "volume": "04",
+      "description": "An exploration of the relationship between hormone health, weight management and body composition.",
+      "subtitle": "Separate medical decisions",
+      "chapters": [
+        "The Scale Moved. Now What?",
+        "Two Systems, Two Different Jobs",
+        "The Hidden Question Behind Weight Loss",
+        "Does Losing Weight Change Testosterone?",
+        "Can TRT Protect Muscle During GLP-1 Treatment?",
+        "The Safety Conversation Comes First",
+        "Building a Muscle-Aware Weight-Loss Plan",
+        "Your Conversation Checklist",
+        "Sources & Further Reading"
+      ],
+      "fictionalNarrative": true,
+      "editionStatus": "pending-review",
+      "sourceId": "LT-EDU-07"
+    },
+    "indexPolicy": "exclude"
+  },
+  {
+    "path": "/library/books/testosterone-and-peptides",
+    "label": "Testosterone & Peptides: Can You Take Them Together?",
+    "group": "none",
+    "title": "Testosterone & Peptides: Can You Take Them Together?",
+    "description": "A guide to reading research claims, recognizing uncertainty and asking informed questions.",
+    "heading": "Testosterone & Peptides: Can You Take Them Together?",
+    "intro": "A guide to reading research claims, recognizing uncertainty and asking informed questions.",
+    "sections": [
+      {
+        "heading": "Edition status",
+        "text": "The original manuscript is preserved in the private archive. An updated, independently reviewed edition is not yet available to read or download."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "F: new catalog preview; original source-title metadata where identified; new route candidate",
+    "kind": "book-detail",
+    "book": {
+      "id": "TE-05",
+      "title": "Testosterone & Peptides: Can You Take Them Together?",
+      "slug": "testosterone-and-peptides",
+      "series": "Testosterone Essentials",
+      "volume": "05",
+      "description": "A guide to reading research claims, recognizing uncertainty and asking informed questions.",
+      "subtitle": "Research and uncertainty",
+      "chapters": [
+        "The Miracle Molecule in the Group Chat",
+        "First, What Is a Peptide?",
+        "Why Testosterone and Peptides Get Paired Online",
+        "Five Questions to Ask About Any Peptide",
+        "BPC-157, Sermorelin, and the Evidence Gap",
+        "The Regulatory Story Is Still Changing",
+        "Why Combining Treatments Raises the Bar",
+        "The Smart Reader's Peptide Checklist",
+        "Sources & Further Reading"
+      ],
+      "fictionalNarrative": true,
+      "editionStatus": "pending-review",
+      "sourceId": "LT-EDU-07"
+    },
+    "indexPolicy": "exclude"
+  },
+  {
+    "path": "/library/books/glp-1-diet-and-metabolic-optimization",
+    "label": "GLP-1 Diet & Metabolic Optimization Protocol",
+    "group": "none",
+    "title": "GLP-1 Diet & Metabolic Optimization Protocol",
+    "description": "A historical 17-chapter educational manuscript about nutrition, lifestyle and metabolic health, awaiting updated review.",
+    "heading": "GLP-1 Diet & Metabolic Optimization Protocol",
+    "intro": "A historical 17-chapter educational manuscript about nutrition, lifestyle and metabolic health, awaiting updated review.",
+    "sections": [
+      {
+        "heading": "Edition status",
+        "text": "The original manuscript is preserved in the private archive. An updated, independently reviewed edition is not yet available to read or download."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "F: new catalog preview; original source-title metadata where identified; new route candidate",
+    "kind": "book-detail",
+    "book": {
+      "id": "GLP-01",
+      "title": "GLP-1 Diet & Metabolic Optimization Protocol",
+      "slug": "glp-1-diet-and-metabolic-optimization",
+      "series": "Metabolic health collection",
+      "volume": "01",
+      "description": "A historical 17-chapter educational manuscript about nutrition, lifestyle and metabolic health, awaiting updated review.",
+      "subtitle": "Nutrition and metabolic health",
+      "chapters": [
+        "Introduction to GLP-1 Nutrition",
+        "3-Day Sample Meal Plan",
+        "Hydration & Electrolyte Balance",
+        "Foods to Limit on GLP-1 Therapy",
+        "Foods That Support GLP-1 Therapy",
+        "BMR & TDEE Explained",
+        "Macronutrients Simplified",
+        "The Three-Phase System",
+        "Mindful Eating & Portion Control",
+        "Nutrient-Dense vs Calorie-Dense",
+        "Fiber Strategy",
+        "Carbohydrate Strategy",
+        "Protein Strategy",
+        "Fat Strategy",
+        "Intermittent Fasting Overview",
+        "Long-Term Weight Management",
+        "Managing Common Side Effects"
+      ],
+      "fictionalNarrative": false,
+      "editionStatus": "pending-review",
+      "sourceId": "LT-EDU-01"
+    },
+    "indexPolicy": "exclude"
+  },
+  {
+    "path": "/library/research-and-answers",
+    "label": "Research & Answers",
+    "group": "none",
+    "title": "Research & Answers",
+    "description": "Explore evidence literacy, terminology, comparisons and educational questions.",
+    "heading": "Research & Answers",
+    "intro": "Explore evidence literacy, terminology, comparisons and educational questions.",
+    "sections": [
+      {
+        "heading": "Questions worth exploring",
+        "text": "The original Ask, scenario and laboratory education archives supply topic references for future reviewed articles. This collection does not answer personal medical questions."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "F: new catalog preview; original source-title metadata where identified; new route candidate",
+    "kind": "library-research",
+    "indexPolicy": "exclude"
+  },
+  {
+    "path": "/library/webinars",
+    "label": "Webinars",
+    "group": "none",
+    "title": "Hormone education webinars",
+    "description": "Explore the planned men’s and women’s hormone education collections.",
+    "heading": "Hormone education webinars",
+    "intro": "Explore the planned men’s and women’s hormone education collections.",
+    "sections": [
+      {
+        "heading": "Men’s hormone education",
+        "text": "Original curriculum and educational manuscript preserved. A reviewed edition and recording availability are pending."
+      },
+      {
+        "heading": "Women’s hormone education",
+        "text": "Original curriculum and educational manuscript preserved. A reviewed edition and recording availability are pending."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "F: new catalog preview; original source-title metadata where identified; new route candidate",
+    "kind": "library-webinars",
+    "indexPolicy": "exclude"
+  },
+  {
+    "path": "/library/editorial-standards",
+    "label": "Editorial standards",
+    "group": "none",
+    "title": "Editorial standards",
+    "description": "Our proposed standards for independent, transparent educational content.",
+    "heading": "Editorial standards",
+    "intro": "Our proposed standards for independent, transparent educational content.",
+    "sections": [
+      {
+        "heading": "Source transparency",
+        "text": "Historical source material and newly authored educational copy remain distinguishable. Published articles must identify their supporting evidence and actual author and reviewer."
+      },
+      {
+        "heading": "Review and corrections",
+        "text": "Medical claims, rights, dates and conflicts must be reviewed before publication. Corrections and updated versions should be clearly documented."
+      },
+      {
+        "heading": "Editorial independence",
+        "text": "Sponsorship or affiliate relationships must be disclosed and cannot determine editorial conclusions."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "F: new catalog preview; original source-title metadata where identified; new route candidate",
+    "kind": "library-editorial"
+  },
+  {
+    "path": "/calculators",
+    "label": "Educational tools",
+    "group": "main",
+    "title": "Educational tools",
+    "description": "Understand lab reports and explore educational topics.",
+    "heading": "Explore the numbers. Understand the context.",
+    "intro": "Four educational experiences explain reference intervals, symptom topics, resting energy estimates and nutrition arithmetic. No personal health information is accepted.",
+    "sections": [
+      {
+        "heading": "Scope and review status",
+        "text": "This is an educational development draft. Real-value interpretation, diagnostic scoring and clinical workflows are not enabled. Independent review is required before publication."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "new-preview-implementation; LT-CALC-01 educational scope",
+    "kind": "tools-index",
+    "indexPolicy": "exclude"
+  },
+  {
+    "path": "/calculators/biomarker-explorer",
+    "label": "Lab Explorer",
+    "group": "none",
+    "title": "Hormone Lab Explorer",
+    "description": "A fictional laboratory-report demonstration with no personal input.",
+    "heading": "Hormone Lab Explorer",
+    "intro": "Learn how a numerical measurement relates to a supplied interval, and why context and units matter.",
+    "sections": [
+      {
+        "heading": "Scope and review status",
+        "text": "This is an educational development draft. Real-value interpretation, diagnostic scoring and clinical workflows are not enabled. Independent review is required before publication."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "new-preview-implementation; LT-CALC-01 educational scope",
+    "kind": "lab-explorer",
+    "indexPolicy": "exclude"
+  },
+  {
+    "path": "/calculators/hormone-symptom-explorer",
+    "label": "Symptom reference",
+    "group": "none",
+    "title": "Hormone Symptom & Side-Effect Reference Grid",
+    "description": "Browse general hormone education and medication-information topics.",
+    "heading": "Symptom & side-effect reference",
+    "intro": "Explore topic-based educational context and questions. These are not personal assessments or ranked causes.",
+    "sections": [
+      {
+        "heading": "Scope and review status",
+        "text": "This is an educational development draft. Real-value interpretation, diagnostic scoring and clinical workflows are not enabled. Independent review is required before publication."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "new-preview-implementation; LT-CALC-01 educational scope",
+    "kind": "symptom-explorer",
+    "indexPolicy": "exclude"
+  },
+  {
+    "path": "/metabolism-calculator",
+    "label": "Metabolism",
+    "group": "none",
+    "title": "Metabolism worked examples",
+    "description": "Learn how resting energy and activity assumptions combine through fixed, fictional worked examples.",
+    "heading": "Energy, in context.",
+    "intro": "Learn how resting energy and activity assumptions combine through fixed, fictional worked examples.",
+    "sections": [
+      {
+        "heading": "Educational scope",
+        "text": "This is a private development demonstration. Clinical and editorial review and an approved release are required before public use."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "new B3.1 educational reconstruction; fixed synthetic examples",
+    "kind": "education-tool",
+    "toolId": "energy-examples",
+    "indexPolicy": "exclude"
+  },
+  {
+    "path": "/calculators/nutrition-math",
+    "label": "Nutrition math",
+    "group": "none",
+    "title": "Nutrition energy mathematics",
+    "description": "Compare fictional food labels and understand the arithmetic behind energy from macronutrients.",
+    "heading": "What the label adds up to.",
+    "intro": "Compare fictional food labels and understand the arithmetic behind energy from macronutrients.",
+    "sections": [
+      {
+        "heading": "Educational scope",
+        "text": "This is a private development demonstration. Clinical and editorial review and an approved release are required before public use."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "new B3.1 educational reconstruction; fixed synthetic examples",
+    "kind": "education-tool",
+    "toolId": "nutrition-math",
+    "indexPolicy": "exclude"
+  },
+  {
+    "path": "/knowledge",
+    "label": "Knowledge index",
+    "title": "Hormone health knowledge index",
+    "description": "Browse the Low T educational reading map and book chapter inventory.",
+    "heading": "Explore by topic",
+    "intro": "A reading map across our books, educational tools and discussion boards. Choose a subject, then follow the original chapter inventory and related learning pages.",
+    "provenance": "B4 new editorial navigation; LT-P7-01, LT-EDU-01/07 and LT-R04E source identities; not original deployed page",
+    "group": "none",
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "sections": [
+      {
+        "heading": "How to use this index",
+        "text": "Choose a topic to browse the available educational pages and original chapter titles. These are reading paths, not a diagnosis, personal treatment recommendation or clinical decision tree."
+      }
+    ],
+    "kind": "knowledge-index",
+    "indexPolicy": "exclude",
+    "discovery": {
+      "topics": [
+        {
+          "id": "HB",
+          "title": "Hormone biology",
+          "description": "Learn the terminology behind hormone production, signaling and binding.",
+          "paths": [
+            "/mens-hormone-therapy",
+            "/womens-hormone-therapy",
+            "/lab-testing"
+          ],
+          "origin": "existing-root"
+        },
+        {
+          "id": "SX",
+          "title": "Symptoms and context",
+          "description": "Explore why symptoms deserve context and how to prepare questions for a clinician.",
+          "paths": [
+            "/calculators/hormone-symptom-explorer",
+            "/forum/symptoms-and-troubleshooting",
+            "/mens-hormone-therapy"
+          ],
+          "origin": "existing-root"
+        },
+        {
+          "id": "ML",
+          "title": "Men’s low testosterone",
+          "description": "Explore testosterone education, testing terminology and the original introductory guide.",
+          "paths": [
+            "/mens-hormone-therapy",
+            "/lab-testing",
+            "/forum/hormone-optimization"
+          ],
+          "origin": "existing-root"
+        },
+        {
+          "id": "FL",
+          "title": "Women’s testosterone",
+          "description": "Find the women’s educational pathway and related laboratory reading. A dedicated reviewed book edition remains open.",
+          "paths": [
+            "/womens-hormone-therapy",
+            "/lab-testing",
+            "/library/webinars"
+          ],
+          "origin": "existing-root"
+        },
+        {
+          "id": "MT",
+          "title": "Men’s testosterone therapy",
+          "description": "Learn about treatment discussions and questions to bring to a licensed clinician.",
+          "paths": [
+            "/mens-hormone-therapy",
+            "/forum/protocol-discussions",
+            "/library/editorial-standards"
+          ],
+          "origin": "existing-root"
+        },
+        {
+          "id": "WH",
+          "title": "Women’s hormone health",
+          "description": "Explore the menopause and women’s education pathways; no personal treatment selection.",
+          "paths": [
+            "/womens-hormone-therapy",
+            "/library/webinars",
+            "/forum/hormone-optimization"
+          ],
+          "origin": "existing-root"
+        },
+        {
+          "id": "DX",
+          "title": "Biomarkers and testing",
+          "description": "Understand laboratory-report terms, units, reference intervals and sample reading examples.",
+          "paths": [
+            "/lab-testing",
+            "/calculators/biomarker-explorer",
+            "/forum/lab-panels-and-biomarkers"
+          ],
+          "origin": "existing-root"
+        },
+        {
+          "id": "RX",
+          "title": "Medications and formulations",
+          "description": "Browse educational context about medical products and evidence. No product recommendations or prescribing.",
+          "paths": [
+            "/library/research-and-answers",
+            "/forum/protocol-discussions",
+            "/forum/wellness-injections"
+          ],
+          "origin": "existing-root"
+        },
+        {
+          "id": "SM",
+          "title": "Safety and monitoring",
+          "description": "Find educational safety discussions and questions for a qualified clinician.",
+          "paths": [
+            "/calculators/hormone-symptom-explorer",
+            "/lab-testing",
+            "/forum/symptoms-and-troubleshooting"
+          ],
+          "origin": "existing-root"
+        },
+        {
+          "id": "SR",
+          "title": "Sexual and reproductive health",
+          "description": "Explore educational reading about sexual and reproductive health with attention to individual context.",
+          "paths": [
+            "/mens-hormone-therapy",
+            "/womens-hormone-therapy",
+            "/forum/hormone-optimization"
+          ],
+          "origin": "existing-root"
+        },
+        {
+          "id": "LH",
+          "title": "Life stage and lifestyle",
+          "description": "Find reading about aging, sleep, activity and daily health habits.",
+          "paths": [
+            "/forum/community-discussion",
+            "/calculators",
+            "/library"
+          ],
+          "origin": "existing-root"
+        },
+        {
+          "id": "CA",
+          "title": "Care questions and discovery",
+          "description": "Prepare questions for independent medical care and learn how to evaluate information sources.",
+          "paths": [
+            "/library/editorial-standards",
+            "/locations/metro",
+            "/forum/ask-the-clinic"
+          ],
+          "origin": "existing-root"
+        },
+        {
+          "id": "ME",
+          "title": "Metabolic health and nutrition",
+          "description": "Explore book chapters on metabolism, nutrition and worked arithmetic examples.",
+          "paths": [
+            "/metabolism-calculator",
+            "/calculators/nutrition-math",
+            "/forum/medical-weight-loss"
+          ],
+          "origin": "new-collection"
+        },
+        {
+          "id": "EV",
+          "title": "Evidence and research literacy",
+          "description": "Find references, evidence questions and editorial-review context.",
+          "paths": [
+            "/library/research-and-answers",
+            "/library/editorial-standards",
+            "/library/webinars"
+          ],
+          "origin": "new-collection"
+        }
+      ],
+      "chapters": [
+        {
+          "bookId": "TE-01",
+          "chapter": 1,
+          "topic": "SX"
+        },
+        {
+          "bookId": "TE-01",
+          "chapter": 2,
+          "topic": "HB"
+        },
+        {
+          "bookId": "TE-01",
+          "chapter": 3,
+          "topic": "SX"
+        },
+        {
+          "bookId": "TE-01",
+          "chapter": 4,
+          "topic": "DX"
+        },
+        {
+          "bookId": "TE-01",
+          "chapter": 5,
+          "topic": "ML"
+        },
+        {
+          "bookId": "TE-01",
+          "chapter": 6,
+          "topic": "MT"
+        },
+        {
+          "bookId": "TE-01",
+          "chapter": 7,
+          "topic": "CA"
+        },
+        {
+          "bookId": "TE-01",
+          "chapter": 8,
+          "topic": "ML"
+        },
+        {
+          "bookId": "TE-01",
+          "chapter": 9,
+          "topic": "EV"
+        },
+        {
+          "bookId": "TE-02",
+          "chapter": 1,
+          "topic": "LH"
+        },
+        {
+          "bookId": "TE-02",
+          "chapter": 2,
+          "topic": "EV"
+        },
+        {
+          "bookId": "TE-02",
+          "chapter": 3,
+          "topic": "SR"
+        },
+        {
+          "bookId": "TE-02",
+          "chapter": 4,
+          "topic": "LH"
+        },
+        {
+          "bookId": "TE-02",
+          "chapter": 5,
+          "topic": "SX"
+        },
+        {
+          "bookId": "TE-02",
+          "chapter": 6,
+          "topic": "SM"
+        },
+        {
+          "bookId": "TE-02",
+          "chapter": 7,
+          "topic": "MT"
+        },
+        {
+          "bookId": "TE-02",
+          "chapter": 8,
+          "topic": "CA"
+        },
+        {
+          "bookId": "TE-02",
+          "chapter": 9,
+          "topic": "EV"
+        },
+        {
+          "bookId": "TE-03",
+          "chapter": 1,
+          "topic": "SM"
+        },
+        {
+          "bookId": "TE-03",
+          "chapter": 2,
+          "topic": "SM"
+        },
+        {
+          "bookId": "TE-03",
+          "chapter": 3,
+          "topic": "SM"
+        },
+        {
+          "bookId": "TE-03",
+          "chapter": 4,
+          "topic": "SR"
+        },
+        {
+          "bookId": "TE-03",
+          "chapter": 5,
+          "topic": "SM"
+        },
+        {
+          "bookId": "TE-03",
+          "chapter": 6,
+          "topic": "SM"
+        },
+        {
+          "bookId": "TE-03",
+          "chapter": 7,
+          "topic": "SM"
+        },
+        {
+          "bookId": "TE-03",
+          "chapter": 8,
+          "topic": "CA"
+        },
+        {
+          "bookId": "TE-03",
+          "chapter": 9,
+          "topic": "EV"
+        },
+        {
+          "bookId": "TE-04",
+          "chapter": 1,
+          "topic": "ME"
+        },
+        {
+          "bookId": "TE-04",
+          "chapter": 2,
+          "topic": "HB"
+        },
+        {
+          "bookId": "TE-04",
+          "chapter": 3,
+          "topic": "ME"
+        },
+        {
+          "bookId": "TE-04",
+          "chapter": 4,
+          "topic": "ML"
+        },
+        {
+          "bookId": "TE-04",
+          "chapter": 5,
+          "topic": "RX"
+        },
+        {
+          "bookId": "TE-04",
+          "chapter": 6,
+          "topic": "SM"
+        },
+        {
+          "bookId": "TE-04",
+          "chapter": 7,
+          "topic": "ME"
+        },
+        {
+          "bookId": "TE-04",
+          "chapter": 8,
+          "topic": "CA"
+        },
+        {
+          "bookId": "TE-04",
+          "chapter": 9,
+          "topic": "EV"
+        },
+        {
+          "bookId": "TE-05",
+          "chapter": 1,
+          "topic": "RX"
+        },
+        {
+          "bookId": "TE-05",
+          "chapter": 2,
+          "topic": "HB"
+        },
+        {
+          "bookId": "TE-05",
+          "chapter": 3,
+          "topic": "RX"
+        },
+        {
+          "bookId": "TE-05",
+          "chapter": 4,
+          "topic": "EV"
+        },
+        {
+          "bookId": "TE-05",
+          "chapter": 5,
+          "topic": "RX"
+        },
+        {
+          "bookId": "TE-05",
+          "chapter": 6,
+          "topic": "EV"
+        },
+        {
+          "bookId": "TE-05",
+          "chapter": 7,
+          "topic": "SM"
+        },
+        {
+          "bookId": "TE-05",
+          "chapter": 8,
+          "topic": "EV"
+        },
+        {
+          "bookId": "TE-05",
+          "chapter": 9,
+          "topic": "EV"
+        },
+        {
+          "bookId": "GLP-01",
+          "chapter": 1,
+          "topic": "ME"
+        },
+        {
+          "bookId": "GLP-01",
+          "chapter": 2,
+          "topic": "ME"
+        },
+        {
+          "bookId": "GLP-01",
+          "chapter": 3,
+          "topic": "ME"
+        },
+        {
+          "bookId": "GLP-01",
+          "chapter": 4,
+          "topic": "ME"
+        },
+        {
+          "bookId": "GLP-01",
+          "chapter": 5,
+          "topic": "ME"
+        },
+        {
+          "bookId": "GLP-01",
+          "chapter": 6,
+          "topic": "ME"
+        },
+        {
+          "bookId": "GLP-01",
+          "chapter": 7,
+          "topic": "ME"
+        },
+        {
+          "bookId": "GLP-01",
+          "chapter": 8,
+          "topic": "ME"
+        },
+        {
+          "bookId": "GLP-01",
+          "chapter": 9,
+          "topic": "ME"
+        },
+        {
+          "bookId": "GLP-01",
+          "chapter": 10,
+          "topic": "ME"
+        },
+        {
+          "bookId": "GLP-01",
+          "chapter": 11,
+          "topic": "ME"
+        },
+        {
+          "bookId": "GLP-01",
+          "chapter": 12,
+          "topic": "ME"
+        },
+        {
+          "bookId": "GLP-01",
+          "chapter": 13,
+          "topic": "ME"
+        },
+        {
+          "bookId": "GLP-01",
+          "chapter": 14,
+          "topic": "ME"
+        },
+        {
+          "bookId": "GLP-01",
+          "chapter": 15,
+          "topic": "LH"
+        },
+        {
+          "bookId": "GLP-01",
+          "chapter": 16,
+          "topic": "ME"
+        },
+        {
+          "bookId": "GLP-01",
+          "chapter": 17,
+          "topic": "SM"
+        }
+      ],
+      "edges": [
+        {
+          "from": "/",
+          "to": "/knowledge",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/calculators",
+          "to": "/knowledge",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/calculators/biomarker-explorer",
+          "to": "/knowledge",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/calculators/biomarker-explorer",
+          "to": "/lab-testing",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/calculators/biomarker-explorer",
+          "to": "/library/books/do-i-have-low-testosterone",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/calculators/hormone-symptom-explorer",
+          "to": "/knowledge",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/calculators/hormone-symptom-explorer",
+          "to": "/library/books/is-testosterone-therapy-safe",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/calculators/hormone-symptom-explorer",
+          "to": "/library/books/what-can-testosterone-really-do",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/calculators/nutrition-math",
+          "to": "/knowledge",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/calculators/nutrition-math",
+          "to": "/library/books/glp-1-diet-and-metabolic-optimization",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/calculators/nutrition-math",
+          "to": "/metabolism-calculator",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/forum",
+          "to": "/knowledge",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/forum/ask-the-clinic",
+          "to": "/knowledge",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/forum/ask-the-clinic",
+          "to": "/locations/metro",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/forum/community-discussion",
+          "to": "/knowledge",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/forum/community-discussion",
+          "to": "/library/books/what-can-testosterone-really-do",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/forum/hormone-optimization",
+          "to": "/knowledge",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/forum/hormone-optimization",
+          "to": "/library/books/do-i-have-low-testosterone",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/forum/lab-panels-and-biomarkers",
+          "to": "/knowledge",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/forum/lab-panels-and-biomarkers",
+          "to": "/lab-testing",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/forum/medical-weight-loss",
+          "to": "/knowledge",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/forum/medical-weight-loss",
+          "to": "/library/books/glp-1-diet-and-metabolic-optimization",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/forum/medical-weight-loss",
+          "to": "/library/books/testosterone-and-glp-1s",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/forum/protocol-discussions",
+          "to": "/knowledge",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/forum/protocol-discussions",
+          "to": "/library/books/testosterone-and-peptides",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/forum/symptoms-and-troubleshooting",
+          "to": "/knowledge",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/forum/symptoms-and-troubleshooting",
+          "to": "/library/books/is-testosterone-therapy-safe",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/forum/wellness-injections",
+          "to": "/knowledge",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/knowledge",
+          "to": "/",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/knowledge",
+          "to": "/calculators",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/knowledge",
+          "to": "/calculators/biomarker-explorer",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/knowledge",
+          "to": "/calculators/hormone-symptom-explorer",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/knowledge",
+          "to": "/calculators/nutrition-math",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/knowledge",
+          "to": "/forum",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/knowledge",
+          "to": "/forum/ask-the-clinic",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/knowledge",
+          "to": "/forum/community-discussion",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/knowledge",
+          "to": "/forum/hormone-optimization",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/knowledge",
+          "to": "/forum/lab-panels-and-biomarkers",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/knowledge",
+          "to": "/forum/medical-weight-loss",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/knowledge",
+          "to": "/forum/protocol-discussions",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/knowledge",
+          "to": "/forum/symptoms-and-troubleshooting",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/knowledge",
+          "to": "/forum/wellness-injections",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/knowledge",
+          "to": "/lab-testing",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/knowledge",
+          "to": "/library",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/knowledge",
+          "to": "/library/books/do-i-have-low-testosterone",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/knowledge",
+          "to": "/library/books/glp-1-diet-and-metabolic-optimization",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/knowledge",
+          "to": "/library/books/is-testosterone-therapy-safe",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/knowledge",
+          "to": "/library/books/testosterone-and-glp-1s",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/knowledge",
+          "to": "/library/books/testosterone-and-peptides",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/knowledge",
+          "to": "/library/books/what-can-testosterone-really-do",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/knowledge",
+          "to": "/library/editorial-standards",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/knowledge",
+          "to": "/library/research-and-answers",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/knowledge",
+          "to": "/library/webinars",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/knowledge",
+          "to": "/locations/metro",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/knowledge",
+          "to": "/mens-hormone-therapy",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/knowledge",
+          "to": "/metabolism-calculator",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/knowledge",
+          "to": "/womens-hormone-therapy",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/lab-testing",
+          "to": "/calculators/biomarker-explorer",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/lab-testing",
+          "to": "/forum/lab-panels-and-biomarkers",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/lab-testing",
+          "to": "/knowledge",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/lab-testing",
+          "to": "/library/books/do-i-have-low-testosterone",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/lab-testing",
+          "to": "/library/books/is-testosterone-therapy-safe",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library",
+          "to": "/knowledge",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/books/do-i-have-low-testosterone",
+          "to": "/calculators/biomarker-explorer",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/books/do-i-have-low-testosterone",
+          "to": "/forum/hormone-optimization",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/books/do-i-have-low-testosterone",
+          "to": "/knowledge",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/books/do-i-have-low-testosterone",
+          "to": "/lab-testing",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/books/do-i-have-low-testosterone",
+          "to": "/mens-hormone-therapy",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/books/glp-1-diet-and-metabolic-optimization",
+          "to": "/calculators/nutrition-math",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/books/glp-1-diet-and-metabolic-optimization",
+          "to": "/forum/medical-weight-loss",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/books/glp-1-diet-and-metabolic-optimization",
+          "to": "/knowledge",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/books/glp-1-diet-and-metabolic-optimization",
+          "to": "/library/books/testosterone-and-glp-1s",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/books/glp-1-diet-and-metabolic-optimization",
+          "to": "/metabolism-calculator",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/books/is-testosterone-therapy-safe",
+          "to": "/calculators/hormone-symptom-explorer",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/books/is-testosterone-therapy-safe",
+          "to": "/forum/symptoms-and-troubleshooting",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/books/is-testosterone-therapy-safe",
+          "to": "/knowledge",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/books/is-testosterone-therapy-safe",
+          "to": "/lab-testing",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/books/is-testosterone-therapy-safe",
+          "to": "/library/editorial-standards",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/books/testosterone-and-glp-1s",
+          "to": "/forum/medical-weight-loss",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/books/testosterone-and-glp-1s",
+          "to": "/knowledge",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/books/testosterone-and-glp-1s",
+          "to": "/library/books/glp-1-diet-and-metabolic-optimization",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/books/testosterone-and-glp-1s",
+          "to": "/metabolism-calculator",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/books/testosterone-and-peptides",
+          "to": "/forum/protocol-discussions",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/books/testosterone-and-peptides",
+          "to": "/knowledge",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/books/testosterone-and-peptides",
+          "to": "/library/editorial-standards",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/books/testosterone-and-peptides",
+          "to": "/library/research-and-answers",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/books/what-can-testosterone-really-do",
+          "to": "/calculators/hormone-symptom-explorer",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/books/what-can-testosterone-really-do",
+          "to": "/forum/community-discussion",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/books/what-can-testosterone-really-do",
+          "to": "/knowledge",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/books/what-can-testosterone-really-do",
+          "to": "/mens-hormone-therapy",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/editorial-standards",
+          "to": "/knowledge",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/editorial-standards",
+          "to": "/library/books/is-testosterone-therapy-safe",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/editorial-standards",
+          "to": "/library/books/testosterone-and-peptides",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/editorial-standards",
+          "to": "/locations/metro",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/research-and-answers",
+          "to": "/knowledge",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/research-and-answers",
+          "to": "/library/books/testosterone-and-peptides",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/webinars",
+          "to": "/knowledge",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/library/webinars",
+          "to": "/womens-hormone-therapy",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/locations/metro",
+          "to": "/forum/ask-the-clinic",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/locations/metro",
+          "to": "/knowledge",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/locations/metro",
+          "to": "/library/editorial-standards",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/mens-hormone-therapy",
+          "to": "/knowledge",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/mens-hormone-therapy",
+          "to": "/library/books/do-i-have-low-testosterone",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/mens-hormone-therapy",
+          "to": "/library/books/what-can-testosterone-really-do",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/metabolism-calculator",
+          "to": "/calculators/nutrition-math",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/metabolism-calculator",
+          "to": "/knowledge",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/metabolism-calculator",
+          "to": "/library/books/glp-1-diet-and-metabolic-optimization",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/metabolism-calculator",
+          "to": "/library/books/testosterone-and-glp-1s",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/womens-hormone-therapy",
+          "to": "/knowledge",
+          "kind": "related-reading"
+        },
+        {
+          "from": "/womens-hormone-therapy",
+          "to": "/library/webinars",
+          "kind": "related-reading"
+        }
+      ]
+    }
+  },
+  {
+    "path": "/locations/metro",
+    "label": "Geographic discovery",
+    "title": "National directory research",
+    "description": "Historical geographic inventory and directory review boundaries.",
+    "heading": "National directory research",
+    "intro": "An inventory of historical metro labels for a future independently verified discovery directory. No healthcare providers, services, or clinic availability are listed.",
+    "provenance": "B4 new editorial navigation; LT-P7-01, LT-EDU-01/07 and LT-R04E source identities; not original deployed page",
+    "group": "none",
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "sections": [
+      {
+        "heading": "What a future listing must verify",
+        "text": "Confirm a real provider or business, location, current service information, source date, contact details, and any commercial relationship before publishing. Educational reach does not establish availability of medical care."
+      }
+    ],
+    "kind": "metro-index",
+    "indexPolicy": "exclude",
+    "metroGroups": [
+      {
+        "region": "Midwest",
+        "cities": [
+          "Chicago, IL",
+          "Columbus, OH",
+          "Indianapolis, IN",
+          "Detroit, MI",
+          "Milwaukee, WI",
+          "Kansas City, MO",
+          "Omaha, NE",
+          "Minneapolis, MN",
+          "Wichita, KS",
+          "Cleveland, OH",
+          "St. Paul, MN",
+          "Cincinnati, OH",
+          "St. Louis, MO",
+          "Lincoln, NE",
+          "Toledo, OH",
+          "Fort Wayne, IN",
+          "Madison, WI",
+          "Des Moines, IA",
+          "Grand Rapids, MI",
+          "Aurora, IL",
+          "Akron, OH",
+          "Overland Park, KS",
+          "Sioux Falls, SD"
+        ]
+      },
+      {
+        "region": "Northeast",
+        "cities": [
+          "New York, NY",
+          "Philadelphia, PA",
+          "Boston, MA",
+          "Pittsburgh, PA",
+          "Newark, NJ",
+          "Jersey City, NJ",
+          "Buffalo, NY",
+          "Rochester, NY",
+          "Yonkers, NY",
+          "Worcester, MA",
+          "Providence, RI"
+        ]
+      },
+      {
+        "region": "South",
+        "cities": [
+          "Houston, TX",
+          "San Antonio, TX",
+          "Dallas, TX",
+          "Austin, TX",
+          "Jacksonville, FL",
+          "Fort Worth, TX",
+          "Charlotte, NC",
+          "Washington, DC",
+          "Nashville, TN",
+          "Oklahoma City, OK",
+          "El Paso, TX",
+          "Memphis, TN",
+          "Louisville, KY",
+          "Baltimore, MD",
+          "Atlanta, GA",
+          "Raleigh, NC",
+          "Miami, FL",
+          "Virginia Beach, VA",
+          "Tulsa, OK",
+          "Tampa, FL",
+          "Arlington, TX",
+          "New Orleans, LA",
+          "Corpus Christi, TX",
+          "Lexington, KY",
+          "Greensboro, NC",
+          "Plano, TX",
+          "Orlando, FL",
+          "Durham, NC",
+          "St. Petersburg, FL",
+          "Laredo, TX",
+          "Lubbock, TX",
+          "Winston-Salem, NC",
+          "Norfolk, VA",
+          "Chesapeake, VA",
+          "Garland, TX",
+          "Irving, TX",
+          "Hialeah, FL",
+          "Richmond, VA",
+          "Baton Rouge, LA",
+          "Birmingham, AL",
+          "Fayetteville, NC",
+          "Amarillo, TX",
+          "Montgomery, AL",
+          "Little Rock, AR",
+          "Huntsville, AL",
+          "Augusta, GA",
+          "Port St. Lucie, FL",
+          "Grand Prairie, TX",
+          "Columbus, GA",
+          "Tallahassee, FL",
+          "McKinney, TX",
+          "Mobile, AL",
+          "Tuscaloosa, AL",
+          "Auburn, AL",
+          "Hoover, AL",
+          "Madison, AL",
+          "Dothan, AL",
+          "Cape Coral, FL",
+          "Shreveport, LA",
+          "Frisco, TX",
+          "Knoxville, TN",
+          "Brownsville, TX",
+          "Fort Lauderdale, FL",
+          "Chattanooga, TN",
+          "Newport News, VA",
+          "Pembroke Pines, FL",
+          "Savannah, GA",
+          "Athens, GA",
+          "Macon, GA",
+          "Sandy Springs, GA",
+          "Roswell, GA",
+          "Alpharetta, GA",
+          "Cary, NC",
+          "Wilmington, NC",
+          "Asheville, NC"
+        ]
+      },
+      {
+        "region": "West",
+        "cities": [
+          "Los Angeles, CA",
+          "Phoenix, AZ",
+          "San Diego, CA",
+          "San Francisco, CA",
+          "Seattle, WA",
+          "Denver, CO",
+          "Portland, OR",
+          "Las Vegas, NV",
+          "Albuquerque, NM",
+          "Tucson, AZ",
+          "Fresno, CA",
+          "Mesa, AZ",
+          "Sacramento, CA",
+          "Colorado Springs, CO",
+          "Long Beach, CA",
+          "Oakland, CA",
+          "Bakersfield, CA",
+          "Aurora, CO",
+          "Anaheim, CA",
+          "Henderson, NV",
+          "Honolulu, HI",
+          "Riverside, CA",
+          "Santa Ana, CA",
+          "Stockton, CA",
+          "Anchorage, AK",
+          "Irvine, CA",
+          "Chula Vista, CA",
+          "Chandler, AZ",
+          "Scottsdale, AZ",
+          "Reno, NV",
+          "Glendale, AZ",
+          "Gilbert, AZ",
+          "North Las Vegas, NV",
+          "Fremont, CA",
+          "Boise, ID",
+          "Spokane, WA",
+          "Tacoma, WA",
+          "San Bernardino, CA",
+          "Modesto, CA",
+          "Fontana, CA",
+          "Santa Clarita, CA",
+          "Oxnard, CA",
+          "Moreno Valley, CA",
+          "Glendale, CA",
+          "Huntington Beach, CA",
+          "Salt Lake City, UT",
+          "Tempe, AZ",
+          "Vancouver, WA",
+          "Ontario, CA",
+          "Rancho Cucamonga, CA",
+          "Santa Rosa, CA",
+          "Peoria, AZ",
+          "Oceanside, CA",
+          "Elk Grove, CA",
+          "Salem, OR"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/media",
+    "label": "Media",
+    "group": "main",
+    "title": "The Low T journal",
+    "description": "Explore planned editorial series, interviews and independent educational media.",
+    "heading": "The Low T journal",
+    "intro": "A source-led media home for questions about hormone health, evidence and everyday wellbeing.",
+    "sections": [
+      {
+        "heading": "Ideas, not prescriptions",
+        "text": "Explore the reading collection and evidence-literacy resources. Individual advice, clinical services and product endorsements are outside this media preview."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "F: new private media preview; founder strategy and original book identities",
+    "kind": "media-index",
+    "indexPolicy": "exclude",
+    "media": {
+      "series": [
+        {
+          "id": "testosterone-basics",
+          "title": "Understanding testosterone",
+          "bookId": "TE-01",
+          "chapter": 3,
+          "description": "A reading series on terminology, symptoms and the limits of self-diagnosis.",
+          "status": "planned"
+        },
+        {
+          "id": "benefits-context",
+          "title": "Expectations and evidence",
+          "bookId": "TE-02",
+          "chapter": 2,
+          "description": "Questions to ask when evaluating claims about energy, strength and wellbeing.",
+          "status": "planned"
+        },
+        {
+          "id": "safety-literacy",
+          "title": "The safety conversation",
+          "bookId": "TE-03",
+          "chapter": 8,
+          "description": "Evidence literacy and questions to bring to a qualified professional.",
+          "status": "planned"
+        },
+        {
+          "id": "metabolic-context",
+          "title": "Metabolic health and hormones",
+          "bookId": "TE-04",
+          "chapter": 2,
+          "description": "Explore the overlap and distinctions between metabolic health and hormone education.",
+          "status": "planned"
+        },
+        {
+          "id": "peptide-literacy",
+          "title": "Reading peptide claims critically",
+          "bookId": "TE-05",
+          "chapter": 4,
+          "description": "Distinguish emerging research, unknowns and approved uses without product recommendations.",
+          "status": "planned"
+        },
+        {
+          "id": "nutrition-literacy",
+          "title": "Understanding energy and nutrition",
+          "bookId": "GLP-01",
+          "chapter": 6,
+          "description": "Worked educational examples and source reading, not a personalized nutrition prescription.",
+          "status": "planned"
+        }
+      ],
+      "placements": [
+        {
+          "id": "site-media",
+          "title": "Media hub sponsorship",
+          "basis": "Fixed period / approved inventory",
+          "status": "inactive",
+          "partner": null,
+          "approved": false
+        },
+        {
+          "id": "community-category",
+          "title": "Community category sponsorship",
+          "basis": "Fixed period / separate labeled placement",
+          "status": "inactive",
+          "partner": null,
+          "approved": false
+        },
+        {
+          "id": "newsletter",
+          "title": "Newsletter sponsorship",
+          "basis": "Fixed issue / explicit subscriber permission",
+          "status": "inactive",
+          "partner": null,
+          "approved": false
+        },
+        {
+          "id": "video",
+          "title": "Video and interview sponsorship",
+          "basis": "Fixed production / disclosed relationship",
+          "status": "inactive",
+          "partner": null,
+          "approved": false
+        },
+        {
+          "id": "resource-affiliate",
+          "title": "Relevant non-prescription resources",
+          "basis": "Disclosed retail-sale commission only",
+          "status": "inactive",
+          "partner": null,
+          "approved": false
+        }
+      ],
+      "categories": [
+        {
+          "id": "clinics",
+          "label": "Independent hormone practices",
+          "review": "separate-legal-review",
+          "status": "candidate"
+        },
+        {
+          "id": "telehealth",
+          "label": "Telehealth providers",
+          "review": "separate-legal-review",
+          "status": "candidate"
+        },
+        {
+          "id": "labs",
+          "label": "Laboratories and diagnostics",
+          "review": "separate-legal-review",
+          "status": "candidate"
+        },
+        {
+          "id": "pharmacies",
+          "label": "Licensed pharmacies",
+          "review": "separate-legal-review",
+          "status": "candidate"
+        },
+        {
+          "id": "pharma",
+          "label": "Pharmaceutical manufacturers",
+          "review": "separate-legal-review",
+          "status": "candidate"
+        },
+        {
+          "id": "supplements",
+          "label": "Supplement and wellness brands",
+          "review": "claims-review",
+          "status": "candidate"
+        },
+        {
+          "id": "suppliers",
+          "label": "Medical and wellness suppliers",
+          "review": "claims-review",
+          "status": "candidate"
+        },
+        {
+          "id": "experts",
+          "label": "Educational experts and organizations",
+          "review": "standard-review",
+          "status": "candidate"
+        },
+        {
+          "id": "fitness",
+          "label": "Fitness and lifestyle resources",
+          "review": "standard-review",
+          "status": "candidate"
+        }
+      ],
+      "activePartners": [],
+      "activation": false,
+      "newsletterEnabled": false
+    }
+  },
+  {
+    "path": "/media/newsletter",
+    "label": "Newsletter",
+    "group": "none",
+    "title": "The Low T reading list",
+    "description": "Preview our independent educational newsletter concept.",
+    "heading": "The reading list",
+    "intro": "A considered reading list for people who want to understand the science, ask better questions and keep up with editorial resources.",
+    "sections": [
+      {
+        "heading": "Your choice, always",
+        "text": "The proposed newsletter is optional. Reading the website and educational safety content will never require a subscription. Email signup, delivery and preferences are not connected in this preview."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "F: new private media preview; founder strategy and original book identities",
+    "kind": "media-newsletter",
+    "indexPolicy": "exclude"
+  },
+  {
+    "path": "/media/partners",
+    "label": "Partner opportunities",
+    "group": "none",
+    "title": "Partner opportunities",
+    "description": "Learn about proposed independent media partnerships and clearly disclosed commercial placements.",
+    "heading": "Partner with Low T",
+    "intro": "We are designing a transparent media model that makes room for responsible commercial relationships without compromising independent education.",
+    "sections": [
+      {
+        "heading": "Commercial independence",
+        "text": "Sponsorship cannot purchase a medical opinion, directory ranking, forum answer or calculator result. Clinical and medication-related proposals require separate review. No partners are currently verified or contracted in this preview."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "F: new private media preview; founder strategy and original book identities",
+    "kind": "media-partners",
+    "indexPolicy": "exclude"
+  },
+  {
+    "path": "/media/advertising-policy",
+    "label": "Advertising & disclosures",
+    "group": "footer",
+    "title": "Advertising and editorial independence",
+    "description": "Review the proposed boundaries for advertising, affiliate links and editorial independence.",
+    "heading": "Transparency by design",
+    "intro": "Education, reader privacy and editorial independence are the foundation of our proposed media model.",
+    "sections": [
+      {
+        "heading": "What paid relationships mean",
+        "text": "Any future material commercial relationship will be disclosed clearly near the relevant placement or link. A paid placement is not a clinical endorsement."
+      },
+      {
+        "heading": "What we will not sell",
+        "text": "The proposed model excludes personalized treatment recommendations, health-input targeting and undisclosed paid rankings. No sale of prescriptions, clinical lead routing or referral compensation is enabled."
+      }
+    ],
+    "status": "draft",
+    "canonicalConfirmed": false,
+    "reviewRef": null,
+    "reviewedAt": null,
+    "provenance": "F: new private media preview; founder strategy and original book identities",
+    "kind": "media-policy",
+    "indexPolicy": "exclude"
   }
 ]
